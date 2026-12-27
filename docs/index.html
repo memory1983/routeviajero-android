@@ -6,33 +6,13 @@
   <title>RouteViajero · Descarga de prueba</title>
   <style>
     :root { color-scheme: light dark; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.55;
-      background: #faf8f5;
-      color: #1f2328;
-    }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.55; background: #faf8f5; color: #1f2328; }
     main { max-width: 720px; margin: 0 auto; padding: 32px 20px 56px; }
     h1 { font-size: 1.9rem; margin: 0 0 4px; letter-spacing: -0.02em; }
     h2 { font-size: 1.15rem; margin: 32px 0 8px; }
     .lead { color: #5b6470; margin: 0 0 24px; }
-    .card {
-      background: #ffffff;
-      border: 1px solid #e4e0da;
-      border-radius: 16px;
-      padding: 20px;
-      margin: 16px 0;
-    }
-    .button {
-      display: inline-block;
-      padding: 14px 22px;
-      border-radius: 999px;
-      background: #1d6b52;
-      color: #ffffff;
-      font-weight: 600;
-      text-decoration: none;
-    }
+    .card { background: #ffffff; border: 1px solid #e4e0da; border-radius: 16px; padding: 20px; margin: 16px 0; }
+    .button { display: inline-block; padding: 14px 22px; border-radius: 999px; background: #1d6b52; color: #ffffff; font-weight: 600; text-decoration: none; }
     .button:hover { background: #15523f; }
     code { word-break: break-all; font-size: 0.9em; }
     ul { padding-left: 20px; }
@@ -54,30 +34,30 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.4.0</strong> (<code>versionCode</code> 13) · 27 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.4.0.apk">Descargar RouteViajero v9.4.0 (APK)</a></p>
+    <p><strong>Versión 9.5.0</strong> (<code>versionCode</code> 14) · 27 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.5.0.apk">Descargar RouteViajero v9.5.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>7B1621A56725AD8D282DEE51C5AE3FCEA475DCCC12B6CA7DD7FF9E8A849870BE</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.4.0.apk.sha256">RouteViajero-v9.4.0.apk.sha256</a>.</p>
+    <p><code>C8433652EECDE072C80314D24FB65288CFA8B415621C43370AC3533CD3F7AC26</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.5.0.apk.sha256">RouteViajero-v9.5.0.apk.sha256</a>.</p>
   </div>
 
-  <h2>Novedades de la versión 9.4.0</h2>
+  <h2>Novedades de la versión 9.5.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Fotografías visibles:</strong> las 55 fotos autorizadas del catálogo (Florencia y Oporto) van incluidas en el APK y se cargan sin depender de la red ni de Wikimedia, manteniendo autor y licencia.</li>
-      <li><strong>Rutas reales por calles:</strong> nuevo respaldo con OSRM público (routing.openstreetmap.de) que calcula recorridos y matrices a pie, en bici o en coche sin necesidad de iniciar sesión; el mapa dibuja calles reales en lugar de líneas rectas.</li>
-      <li><strong>Recorrido automático:</strong> al terminar la selección de tarjetas con lugares guardados, la app abre el itinerario y lo genera automáticamente.</li>
-      <li><strong>Optimización del planificador:</strong> reubicación e intercambio de visitas entre días por coste real y equilibrio, respetando reservas, comidas y horarios.</li>
+      <li><strong>Límite de caminata diaria:</strong> se configura en el asistente (2, 4, 8 o 12 km, o sin límite). El planificador no supera ese máximo a pie y explica con un motivo explícito los lugares que quedan fuera por ese límite.</li>
+      <li><strong>Fotos en ciudades OSM:</strong> si OpenStreetMap enlaza una imagen de Wikimedia Commons, se muestra con su atribución; las fotos del catálogo de Florencia y Oporto siguen incluidas en el APK y se ven sin red.</li>
+      <li><strong>Retraso personalizable:</strong> desde Hoy se puede retrasar el resto del día con 15, 30, 45 o 60 minutos, o con cualquier valor entre 1 y 240 minutos, siempre con vista previa y deshacer.</li>
+      <li><strong>Rutas reales y recorrido automático:</strong> se mantienen el respaldo OSRM público por calles sin sesión, la apertura y generación automática del itinerario al terminar la selección de tarjetas y la optimización entre días.</li>
     </ul>
   </div>
 
   <h2>Instalación e integridad</h2>
   <div class="card">
     <ul>
-      <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores, por lo que conserva los viajes y datos guardados.</li>
+      <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados (migración Room 8→9 no destructiva).</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.4.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.4.0.apk</code>.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.5.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.5.0.apk</code>.</li>
     </ul>
   </div>
 
