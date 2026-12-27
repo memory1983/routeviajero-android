@@ -34,30 +34,29 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.5.0</strong> (<code>versionCode</code> 14) · 27 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.5.0.apk">Descargar RouteViajero v9.5.0 (APK)</a></p>
+    <p><strong>Versión 9.6.0</strong> (<code>versionCode</code> 15) · 27 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.6.0.apk">Descargar RouteViajero v9.6.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>C8433652EECDE072C80314D24FB65288CFA8B415621C43370AC3533CD3F7AC26</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.5.0.apk.sha256">RouteViajero-v9.5.0.apk.sha256</a>.</p>
+    <p><code>29C838D73AA46F905B17BE462DE7ADFD4BDC63115C69CE98B469027471CD383B</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.6.0.apk.sha256">RouteViajero-v9.6.0.apk.sha256</a>.</p>
   </div>
 
-  <h2>Novedades de la versión 9.5.0</h2>
+  <h2>Novedades de la versión 9.6.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Límite de caminata diaria:</strong> se configura en el asistente (2, 4, 8 o 12 km, o sin límite). El planificador no supera ese máximo a pie y explica con un motivo explícito los lugares que quedan fuera por ese límite.</li>
-      <li><strong>Fotos en ciudades OSM:</strong> si OpenStreetMap enlaza una imagen de Wikimedia Commons, se muestra con su atribución; las fotos del catálogo de Florencia y Oporto siguen incluidas en el APK y se ven sin red.</li>
-      <li><strong>Retraso personalizable:</strong> desde Hoy se puede retrasar el resto del día con 15, 30, 45 o 60 minutos, o con cualquier valor entre 1 y 240 minutos, siempre con vista previa y deshacer.</li>
-      <li><strong>Rutas reales y recorrido automático:</strong> se mantienen el respaldo OSRM público por calles sin sesión, la apertura y generación automática del itinerario al terminar la selección de tarjetas y la optimización entre días.</li>
+      <li><strong>Límite de caminata en todo el flujo:</strong> además de al generar el viaje, el máximo diario a pie se respeta al regenerar un día, al reorganizar o retrasar desde Hoy y en ediciones que recalculan el reloj (duración, añadir, quitar o reordenar paradas); si una propuesta lo superara, no se aplica y se explica.</li>
+      <li><strong>Regeneración diaria:</strong> los lugares candidatos que harían superar el límite diario de caminata se omiten en lugar de romper la restricción.</li>
+      <li><strong>Incluye la v9.5.0:</strong> límite configurable de caminata en el asistente, fotos Wikimedia en lugares OSM, retraso personalizable de 1 a 240 minutos, fotos del catálogo incluidas en el APK, rutas reales OSRM de respaldo y generación automática del recorrido.</li>
     </ul>
   </div>
 
   <h2>Instalación e integridad</h2>
   <div class="card">
     <ul>
-      <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados (migración Room 8→9 no destructiva).</li>
+      <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.5.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.5.0.apk</code>.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.6.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.6.0.apk</code>.</li>
     </ul>
   </div>
 
