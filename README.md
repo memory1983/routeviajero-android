@@ -6,7 +6,7 @@ La página se publica con GitHub Pages desde la carpeta `docs` de la rama `main`
 
 - Instalable: [RouteViajero v8 para Android 8.0 o posterior](https://memory1983.github.io/routeviajero-android/downloads/RouteViajero-v8.apk).
 - Instrucciones e integridad: [página de descarga](https://memory1983.github.io/routeviajero-android/).
-- SHA-256: `F633907E4EEA88F1D1841C7047630C401A1BDFF0E20D6C578994069976F0ED90`.
+- SHA-256: `DF7067020F97342E26DCB4AEE89BE8E97658B71312561FC4323F31293BB36C87`.
 
 Versión de pruebas `8.0.0` (`versionCode` 8), actualizable sobre la v4 con la misma firma.
 La [v4 anterior](downloads/RouteViajero-v4.apk) se conserva para rollback.
