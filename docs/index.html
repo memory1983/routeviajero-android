@@ -34,20 +34,19 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.11.0</strong> (<code>versionCode</code> 20) · 27 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.11.0.apk">Descargar RouteViajero v9.11.0 (APK)</a></p>
+    <p><strong>Versión 9.12.0</strong> (<code>versionCode</code> 21) · 27 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.12.0.apk">Descargar RouteViajero v9.12.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>43C6FBE07C125FC6160A2E4988F327ADD412ED2001AB622F7FD1EF77B25D9890</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.11.0.apk.sha256">RouteViajero-v9.11.0.apk.sha256</a>.</p>
+    <p><code>4F219F43E695FFE04014347E39874CE2D7770397A330EE9D2F2F0EA40345ECC8</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.12.0.apk.sha256">RouteViajero-v9.12.0.apk.sha256</a>.</p>
   </div>
 
-  <h2>Novedades de la versión 9.11.0</h2>
+  <h2>Novedades de la versión 9.12.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Horario propio por día:</strong> desde el menú de cada día del itinerario se puede fijar la hora de inicio y fin de esa jornada (formato HH:mm); vacío usa el horario general del viaje. Las paradas se recalculan y, si no caben en la nueva ventana, no se guarda nada y se explica.</li>
-      <li><strong>Room v10:</strong> nueva migración no destructiva 9→10 con las columnas opcionales de inicio/fin por día; los viajes existentes conservan su horario general.</li>
-      <li><strong>Planificador y Hoy:</strong> la ventana por día se respeta al generar/regenerar, al editar paradas, al mover entre días y en la reorganización/retraso de Hoy.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> motivos de exclusión persistentes y explícitos, detalle de foto ampliado, límite diario de caminata, fotos OSM de Wikimedia, retraso personalizable, fotos empaquetadas, rutas reales OSRM y generación automática del recorrido.</li>
+      <li><strong>Movilidad reducida aplicada al plan:</strong> si el viaje declara silla de ruedas o poca capacidad de caminar y se hace a pie, el planificador aplica un tope conservador de 3 km diarios aunque no se haya fijado un límite explícito; un máximo configurado por el viajero prevalece.</li>
+      <li><strong>Exclusión explicada:</strong> las visitas que no caben por ese tope quedan fuera con el motivo «Supera el límite diario de caminata» y el aviso correspondiente; con coche u otro medio el tope no aplica.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> horario propio por día (Room v10), motivos persistentes y explícitos, detalle de foto, límite de caminata configurable, fotos OSM de Wikimedia, retraso personalizable, fotos empaquetadas, rutas reales OSRM y generación automática del recorrido.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -55,8 +54,8 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.11.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.11.0.apk</code>.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.12.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.12.0.apk</code>.</li>
     </ul>
   </div>
 
