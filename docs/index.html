@@ -34,20 +34,20 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.15.0</strong> (<code>versionCode</code> 24) · 28 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.15.0.apk">Descargar RouteViajero v9.15.0 (APK)</a></p>
+    <p><strong>Versión 9.16.0</strong> (<code>versionCode</code> 25) · 28 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.16.0.apk">Descargar RouteViajero v9.16.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>6DD9C4CC038DCE978E162D80DE45156CEAEDB6B8820CA9518BBBC1AB054D5422</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.15.0.apk.sha256">RouteViajero-v9.15.0.apk.sha256</a>.</p>
+    <p><code>465002F80EEFC7BF812F41885AE8A9376EC39BE429EAF51562B3CF4155F7E431</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.16.0.apk.sha256">RouteViajero-v9.16.0.apk.sha256</a>.</p>
   </div>
 
-  <h2>Novedades de la versión 9.15.0</h2>
+  <h2>Novedades de la versión 9.16.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Orden óptimo real por día:</strong> «Optimizar día» resuelve con búsqueda exhaustiva (programación dinámica de Held-Karp) cada bloque de hasta diez paradas movibles entre anclas, por lo que encuentra el recorrido de menor coste para esa jornada en lugar de quedarse en una mejora local. Las paradas fijas o completadas conservan su posición y solo se cambia el orden si el coste baja estrictamente.</li>
-      <li><strong>Jornadas grandes:</strong> si un bloque supera diez paradas movibles se mantiene la aproximación de vecino más cercano y 2-opt, que tampoco empeora el orden recibido.</li>
-      <li><strong>Banco comparativo:</strong> pruebas deterministas comparan el resultado con fuerza bruta en instancias pequeñas, con y sin origen, con anclas fijas y con bloques grandes; no se afirma optimalidad global entre días distintos.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> días de descanso por fecha en el asistente y Room v11, borrador completo, reorganización de varios días desde Hoy con vista previa y deshacer, movilidad reducida, horario por día, motivos persistentes, detalle de foto, fotos OSM y empaquetadas, rutas reales OSRM de respaldo y generación automática del recorrido.</li>
+      <li><strong>Hoy en día de descanso:</strong> la pantalla Hoy explica que la jornada es libre en lugar de mostrar un mensaje genérico de fin de día, y mantiene disponibles las acciones para reorganizar los días restantes.</li>
+      <li><strong>Próxima jornada a la vista:</strong> si hoy es descanso o ya no quedan visitas pendientes, Hoy muestra la siguiente jornada con visitas o comidas pendientes, con fecha, hora, título y categoría del primer lugar; solo aparece durante un viaje activo.</li>
+      <li><strong>Versión real en el perfil:</strong> el pie del pasaporte muestra la versión instalada de la aplicación en lugar del texto fijo «1.0».</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> optimización exacta por bloques de hasta diez paradas movibles por día, días de descanso por fecha y Room v11, borrador completo, reorganización de varios días desde Hoy con vista previa y deshacer, movilidad reducida, horario por día, motivos persistentes, detalle de foto, fotos OSM y empaquetadas, rutas reales OSRM de respaldo y generación automática del recorrido.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -55,8 +55,8 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.15.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.15.0.apk</code>.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.16.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.16.0.apk</code>.</li>
     </ul>
   </div>
 
