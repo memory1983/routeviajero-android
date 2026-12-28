@@ -34,19 +34,20 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.13.0</strong> (<code>versionCode</code> 22) · 28 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.13.0.apk">Descargar RouteViajero v9.13.0 (APK)</a></p>
+    <p><strong>Versión 9.14.0</strong> (<code>versionCode</code> 23) · 28 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.14.0.apk">Descargar RouteViajero v9.14.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>A027630C0FDAB6033ED58313693D47BF06A149372048C34005FD2E2F1407F733</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.13.0.apk.sha256">RouteViajero-v9.13.0.apk.sha256</a>.</p>
+    <p><code>F7635F1C5F3E4FB2D66C3F97859B7765C67A4F7CF93BBB67AF157BED61C2CBBE</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.14.0.apk.sha256">RouteViajero-v9.14.0.apk.sha256</a>.</p>
   </div>
 
-  <h2>Novedades de la versión 9.13.0</h2>
+  <h2>Novedades de la versión 9.14.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Reorganización de varios días:</strong> desde Hoy, «Reorganizar varios días» propone mover visitas pendientes flexibles entre los días restantes del mismo destino si el reloj real sigue siendo viable y mejora el traslado total. Conserva completadas, reservas fijas y comidas, respeta horarios de apertura, ventana propia de cada día y límite de caminata, y no pierde ni duplica paradas.</li>
-      <li><strong>Vista previa, guardado atómico y deshacer:</strong> la propuesta se revisa antes de guardar; si cualquier día cambió, no se aplica ninguno. Al aplicar se actualizan todos los días en una única transacción y se puede deshacer mientras sigan coincidiendo.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> movilidad reducida con tope conservador de 3 km a pie, horario propio por día (Room v10), motivos persistentes y explícitos, detalle de foto, límite de caminata configurable, fotos OSM de Wikimedia, retraso personalizable, fotos empaquetadas, rutas reales OSRM y generación automática del recorrido.</li>
+      <li><strong>Días de descanso en el asistente:</strong> el paso «Jornada y movilidad» permite marcar fechas concretas como libres. El planificador no programa visitas esos días, muestra la jornada como «Descanso» y reparte los lugares guardados en los demás; también se pueden cambiar después desde el menú de cada día.</li>
+      <li><strong>El borrador conserva todas las preferencias:</strong> al cerrar y reabrir el asistente se mantienen horario de inicio y fin, almuerzo y cena, duraciones, salida y regreso al alojamiento, pausa tras la comida, límite de caminata y días de descanso. Los borradores antiguos siguen cargando con valores por defecto.</li>
+      <li><strong>Migración Room v11 no destructiva:</strong> los viajes y días existentes se conservan; los viajes anteriores quedan sin días de descanso hasta que se marquen.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> reorganización de varios días desde Hoy con vista previa, guardado atómico y deshacer; movilidad reducida con tope conservador de 3 km a pie; horario propio por día; motivos persistentes; detalle de foto; fotos OSM y empaquetadas; rutas reales OSRM de respaldo y generación automática del recorrido.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -54,8 +55,8 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.13.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.13.0.apk</code>.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.14.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.14.0.apk</code>.</li>
     </ul>
   </div>
 
