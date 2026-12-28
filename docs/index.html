@@ -34,20 +34,21 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.19.0</strong> (<code>versionCode</code> 28) · 28 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.19.0.apk">Descargar RouteViajero v9.19.0 (APK)</a></p>
+    <p><strong>Versión 9.20.0</strong> (<code>versionCode</code> 29) · 28 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.20.0.apk">Descargar RouteViajero v9.20.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>DFEF530A2050F2D6CE6B13771B9C1562355BDB9202161C493AD638F82FF6B482</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.19.0.apk.sha256">RouteViajero-v9.19.0.apk.sha256</a>.</p>
+    <p><code>D08676B48FC10A8713FF5BD9EA7A0676C7B0FDC1BDDC6F0780A1366267169A83</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.20.0.apk.sha256">RouteViajero-v9.20.0.apk.sha256</a>.</p>
   </div>
 
-  <h2>Novedades de la versión 9.19.0</h2>
+  <h2>Novedades de la versión 9.20.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Intercambio de visitas entre días:</strong> al usar «Reorganizar varios días», si ninguna reubicación individual cabe o mejora, la propuesta prueba intercambiar dos visitas pendientes flexibles entre dos jornadas del mismo destino. Conserva completadas, reservas fijas y comidas, respeta ventanas horarias, aperturas de lugares y límite de caminata, y solo acepta el intercambio si reduce estrictamente el coste total (minutos de traslado, metros y equilibrio).</li>
-      <li><strong>Guardado atómico del intercambio:</strong> los dos movimientos cruzados se aplican en la misma transacción con control de fotos y revisiones; si un día cambió, no se guarda ninguno. Las identidades de ocurrencia se conservan y se puede deshacer mientras los días sigan coincidiendo.</li>
-      <li><strong>Pruebas nuevas:</strong> caso con dos anclas fijas y ventana ajustada donde mover una sola visita no cabe pero el intercambio mejora el traslado; prueba Robolectric de intercambio atómico en Room. Total: 396 pruebas JVM.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> zona horaria del destino en Hoy, historial completo de visitas reales en el perfil, explicación del día de descanso y próxima jornada pendiente, versión real en perfil, optimización exacta por bloques de hasta diez paradas movibles por día, días de descanso por fecha y Room v11, borrador completo, movilidad reducida, horario por día, motivos persistentes, detalle de foto, fotos OSM y empaquetadas, rutas reales OSRM de respaldo y generación automática del recorrido.</li>
+      <li><strong>Presupuesto diario orientativo:</strong> el itinerario estima por persona y día la suma de entradas con precio conocido en euros y el precio medio de los restaurantes de comidas y cenas. Los precios ausentes o en otra moneda no se inventan: se indican como paradas sin precio.</li>
+      <li><strong>Aviso sin bloquear la planificación:</strong> en el asistente se puede fijar un límite diario opcional de 30, 50, 80 o 120 € por persona (o sin límite). Si la estimación conocida supera el límite, se muestra un aviso en la lista y en el panel del día, pero nunca impide añadir lugares, generar ni editar el plan.</li>
+      <li><strong>Room v12 y borrador:</strong> el límite se guarda en el viaje con migración no destructiva 11→12 y también en el borrador del asistente; los viajes existentes quedan sin límite. En el emulador se actualizó de 9.19.0 a 9.20.0 conservando los viajes existentes.</li>
+      <li><strong>Pruebas:</strong> 404 pruebas JVM, incluidas las del cálculo de presupuesto (4), textos de aviso (3), persistencia y migración 6→12.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> intercambio de visitas entre días al reorganizar, zona horaria del destino en Hoy, historial completo de visitas reales en el perfil, explicación del día de descanso y próxima jornada pendiente, versión real en perfil, optimización exacta por bloques de hasta diez paradas movibles por día, días de descanso, borrador completo, movilidad reducida, horario por día, motivos persistentes, detalle de foto, fotos OSM y empaquetadas, rutas reales OSRM de respaldo y generación automática del recorrido.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -55,8 +56,8 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.19.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.19.0.apk</code>.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.20.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.20.0.apk</code>.</li>
     </ul>
   </div>
 
