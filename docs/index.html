@@ -34,21 +34,20 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.22.0</strong> (<code>versionCode</code> 31) · 28 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.22.0.apk">Descargar RouteViajero v9.22.0 (APK)</a></p>
+    <p><strong>Versión 9.23.0</strong> (<code>versionCode</code> 32) · 28 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.23.0.apk">Descargar RouteViajero v9.23.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>72EB822DE6789474063F1466C9CC0A619C1DFF2BC02FB67FFEE0327FB3A393EF</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.22.0.apk.sha256">RouteViajero-v9.22.0.apk.sha256</a>.</p>
+    <p><code>6A0FE1D9AA3D7F464CCF0D3FE73A534495F0D72AA2EFB15A509413B36116506D</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.23.0.apk.sha256">RouteViajero-v9.23.0.apk.sha256</a>.</p>
   </div>
 
-  <h2>Novedades de la versión 9.22.0</h2>
+  <h2>Novedades de la versión 9.23.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Reanudar el borrador de verdad:</strong> la ruta del asistente recibe el identificador del borrador, de modo que «Continuar» en «Tienes un viaje sin terminar» retoma el paso, los destinos y las preferencias guardadas. El aviso de la pantalla de viajes indica ahora el paso correcto (por ejemplo «Florencia · paso 3 de 6»), y un viaje nuevo conserva su borrador aunque la app se cierre a mitad.</li>
-      <li><strong>Crear viaje una sola vez:</strong> pulsar dos veces «Crear viaje» ya no lanza dos creaciones ni muestra mensajes crudos de cancelación; el botón se bloquea con «Creando…» mientras se guarda el viaje y las cancelaciones de corrutina se tratan como tales.</li>
-      <li><strong>Validación visual del aviso de presupuesto y gasto real:</strong> en emulador API 36 se retomó un borrador guardado en el paso 3 de 6, se creó el viaje con límite diario de 30 € y se generó el itinerario; se ven «Presupuesto ≈ 88,00 € por persona · Supera el límite diario de 30,00 € (aviso, sin bloqueo)» y, tras anotar un gasto real de 35 €, «Gastos reales 35,00 € por persona · Supera el límite diario de 30,00 € (aviso, sin bloqueo)».</li>
-      <li><strong>Pruebas:</strong> 421 pruebas JVM (295 de <code>:core</code> y 126 de <code>:app</code>), incluidas dos nuevas del asistente: reanudación de un borrador guardado con paso, destino y presupuesto, y doble confirmación sin duplicar ni dejar errores.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> gastos reales por persona y día con edición y borrado en Itinerario y Hoy, comparación con el presupuesto estimado y el límite diario con aviso sin bloquear, Room v13 con migración 12→13, presupuesto orientativo, intercambio de visitas entre días al reorganizar, zona horaria del destino en Hoy, historial completo de visitas reales, explicación del día de descanso y próxima jornada, optimización exacta por bloques de hasta diez paradas movibles por día, días de descanso, borrador completo, movilidad reducida, horario por día, motivos persistentes, detalle de foto, fotos OSM y empaquetadas, rutas reales OSRM de respaldo y generación automática del recorrido.</li>
+      <li><strong>Cambiar el límite de presupuesto diario sin recrear el viaje:</strong> desde el menú de opciones de cualquier día del itinerario («Cambiar presupuesto diario…») o desde el botón «Cambiar límite diario» del diálogo «Gastos del día» se elige Sin límite, 30, 50, 80 o 120 € por persona; en Hoy también está disponible desde «Gastos de hoy». El cambio se guarda en el viaje y actualiza al momento los avisos de presupuesto y gasto real sin tocar el plan ni los gastos anotados.</li>
+      <li><strong>Validación en emulador API 36:</strong> se instaló con <code>adb install -r</code> sobre la 9.22.0 conservando los viajes; en el itinerario de «Florencia en primavera» se abrió el menú del día 2, se cambió el límite de «Sin límite» a 30 € y la cabecera mostró «Presupuesto ≈ 88,00 € por persona · Supera el límite diario de 30,00 € (aviso, sin bloqueo)»; también se comprobó el botón «Cambiar límite diario» dentro de «Gastos del día».</li>
+      <li><strong>Pruebas:</strong> 423 pruebas JVM (295 de <code>:core</code> y 128 de <code>:app</code>), con dos pruebas nuevas que verifican que cambiar el límite desde Itinerario o desde Hoy se persiste en el viaje sin alterar las paradas ni sus revisiones.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> reanudación real del borrador guardado con aviso «paso X de 6» y creación única protegida, gastos reales por persona y día con edición y borrado en Itinerario y Hoy, aviso de presupuesto y gasto real sin bloquear la planificación, Room v13 con migración 12→13, intercambio de visitas entre días al reorganizar, zona horaria del destino en Hoy, historial completo de visitas reales, explicación del día de descanso y próxima jornada, optimización exacta por bloques de hasta diez paradas movibles por día, días de descanso, borrador completo, movilidad reducida, horario por día, motivos persistentes, detalle de foto, fotos OSM y empaquetadas, rutas reales OSRM de respaldo y generación automática del recorrido.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -56,8 +55,8 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.22.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.22.0.apk</code>.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.23.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.23.0.apk</code>.</li>
     </ul>
   </div>
 
