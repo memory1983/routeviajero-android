@@ -34,20 +34,20 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.18.0</strong> (<code>versionCode</code> 27) · 28 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.18.0.apk">Descargar RouteViajero v9.18.0 (APK)</a></p>
+    <p><strong>Versión 9.19.0</strong> (<code>versionCode</code> 28) · 28 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.19.0.apk">Descargar RouteViajero v9.19.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>2E5A8AD19D73102B5DFC53E976B421DFF38BFEA95652105B034BCCBC67726CB2</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.18.0.apk.sha256">RouteViajero-v9.18.0.apk.sha256</a>.</p>
+    <p><code>DFEF530A2050F2D6CE6B13771B9C1562355BDB9202161C493AD638F82FF6B482</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.19.0.apk.sha256">RouteViajero-v9.19.0.apk.sha256</a>.</p>
   </div>
 
-  <h2>Novedades de la versión 9.18.0</h2>
+  <h2>Novedades de la versión 9.19.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Hoy usa la fecha local del destino:</strong> la jornada activa se elige según la zona horaria del destino de cada día, no según la fecha del teléfono. Si el móvil aún está en otro huso, Hoy muestra el día correcto del viaje; si ninguna zona coincide o la zona es inválida, se conserva la fecha de respaldo sin romper la pantalla.</li>
-      <li><strong>Reprogramar con la hora local del destino:</strong> reorganizar el día, retrasar y reorganizar varios días convierten la hora actual del sistema a la zona horaria de la jornada antes de calcular el hueco de inicio, evitando horas desplazadas al viajar entre husos.</li>
-      <li><strong>Pruebas de zonas horarias:</strong> nueva batería con casos de día local distinto al del sistema (Pacífico/Kiritimati), fecha de respaldo, zona corrupta y conversión de hora; total de 394 pruebas JVM.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> historial completo de visitas reales en el perfil con corrección individual; explicación del día de descanso y próxima jornada pendiente en Hoy; versión real en perfil; optimización exacta por bloques de hasta diez paradas movibles por día; días de descanso por fecha y Room v11; borrador completo; reorganización multidía; movilidad reducida; horario por día; motivos persistentes; detalle de foto; fotos OSM y empaquetadas; rutas reales OSRM de respaldo y generación automática del recorrido.</li>
+      <li><strong>Intercambio de visitas entre días:</strong> al usar «Reorganizar varios días», si ninguna reubicación individual cabe o mejora, la propuesta prueba intercambiar dos visitas pendientes flexibles entre dos jornadas del mismo destino. Conserva completadas, reservas fijas y comidas, respeta ventanas horarias, aperturas de lugares y límite de caminata, y solo acepta el intercambio si reduce estrictamente el coste total (minutos de traslado, metros y equilibrio).</li>
+      <li><strong>Guardado atómico del intercambio:</strong> los dos movimientos cruzados se aplican en la misma transacción con control de fotos y revisiones; si un día cambió, no se guarda ninguno. Las identidades de ocurrencia se conservan y se puede deshacer mientras los días sigan coincidiendo.</li>
+      <li><strong>Pruebas nuevas:</strong> caso con dos anclas fijas y ventana ajustada donde mover una sola visita no cabe pero el intercambio mejora el traslado; prueba Robolectric de intercambio atómico en Room. Total: 396 pruebas JVM.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> zona horaria del destino en Hoy, historial completo de visitas reales en el perfil, explicación del día de descanso y próxima jornada pendiente, versión real en perfil, optimización exacta por bloques de hasta diez paradas movibles por día, días de descanso por fecha y Room v11, borrador completo, movilidad reducida, horario por día, motivos persistentes, detalle de foto, fotos OSM y empaquetadas, rutas reales OSRM de respaldo y generación automática del recorrido.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -55,8 +55,8 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.18.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.18.0.apk</code>.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.19.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.19.0.apk</code>.</li>
     </ul>
   </div>
 
