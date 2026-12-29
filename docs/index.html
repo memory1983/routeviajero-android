@@ -34,20 +34,20 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.25.0</strong> (<code>versionCode</code> 34) · 29 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.25.0.apk">Descargar RouteViajero v9.25.0 (APK)</a></p>
+    <p><strong>Versión 9.26.0</strong> (<code>versionCode</code> 35) · 29 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.26.0.apk">Descargar RouteViajero v9.26.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>DD071EE790B93257567492CFA4196C2F469207951B951306EF4C18C1DD3580CD</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.25.0.apk.sha256">RouteViajero-v9.25.0.apk.sha256</a>.</p>
+    <p><code>3E1B8750227FD7BC251227F7D641C95F084CEB3FED62E3D6798D76C56636DDD9</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.26.0.apk.sha256">RouteViajero-v9.26.0.apk.sha256</a>.</p>
   </div>
 
-  <h2>Novedades de la versión 9.25.0</h2>
+  <h2>Novedades de la versión 9.26.0</h2>
   <div class="card">
     <ul>
-      <li><strong>El borrador desaparece de verdad al crear el viaje:</strong> el viaje y sus destinos se guardan y el borrador se borra en una única transacción Room (<code>saveTripAndDeleteDraft</code>). Además, «Crear viaje» cancela cualquier guardado pendiente con retardo del asistente, de modo que no puede volver a crear un borrador huérfano después de confirmar.</li>
-      <li><strong>Corrección observada en emulador:</strong> tras crear un viaje quedaba en «Tus viajes» un aviso «Tienes un viaje sin terminar · Florencia · paso 6 de 6». Con la 9.25.0 se retomó ese borrador, se creó el viaje y el aviso desapareció; también se añadió una prueba que confirma justo después de un cambio y comprueba que el guardado pendiente no resucita el borrador.</li>
-      <li><strong>Pruebas:</strong> 429 pruebas JVM (300 de <code>:core</code> y 129 de <code>:app</code>), incluidas las nuevas comprobaciones de borrado del borrador al confirmar y de la carrera con el guardado con retardo.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> ritmo por día en el asistente con Room v14, límite de presupuesto diario editable desde Itinerario y Hoy, reanudación real del borrador con aviso «paso X de 6», creación única protegida, gastos reales por persona y día, aviso de presupuesto y gasto real sin bloquear, Room v13 con gastos, intercambio de visitas entre días, zona horaria del destino en Hoy, historial de visitas, explicación del día de descanso y próxima jornada, optimización exacta por bloques, días de descanso, borrador completo, movilidad reducida, horario por día, motivos persistentes, detalle de foto, fotos OSM y empaquetadas, rutas reales OSRM de respaldo y generación automática del recorrido.</li>
+      <li><strong>Rotación de tres días al reorganizar:</strong> cuando ninguna reubicación individual ni ningún intercambio de dos visitas entre dos días mejora el plan, «Reorganizar varios días» prueba ahora rotaciones cíclicas de una visita pendiente entre tres días distintos (en ambos sentidos). Respeta ventanas horarias, aperturas, anclas completadas o fijas, comidas y límite de caminata, y solo acepta la rotación si reduce estrictamente el coste total (minutos de traslado, metros y equilibrio de carga).</li>
+      <li><strong>Búsqueda acotada y atómica:</strong> la búsqueda de rotaciones se limita de forma determinista a 4000 combinaciones por iteración para no disparar el tiempo de respuesta; la vista previa y el guardado de los tres días siguen usando la misma transacción y deshacer que el resto de reorganizaciones.</li>
+      <li><strong>Pruebas:</strong> 430 pruebas JVM (301 de <code>:core</code> y 129 de <code>:app</code>); nueva prueba de planificación con una matriz 3×3 donde los movimientos individuales y los intercambios no mejoran (empate o peor) pero la rotación de tres días baja el coste de 30 a 21 y conserva anclas e identidades.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> creación del viaje y borrado del borrador atómicos, ritmo por día con Room v14, límite de presupuesto editable desde Itinerario y Hoy, reanudación real del borrador con aviso «paso X de 6», creación única protegida, gastos reales por persona y día con aviso sin bloquear, Room v13 con gastos, zona horaria del destino en Hoy, historial de visitas, explicación del día de descanso y próxima jornada, optimización exacta por bloques, días de descanso, borrador completo, movilidad reducida, horario por día, motivos persistentes, detalle de foto, fotos OSM y empaquetadas, rutas reales OSRM de respaldo y generación automática del recorrido.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -55,8 +55,8 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.25.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.25.0.apk</code>.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.26.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.26.0.apk</code>.</li>
     </ul>
   </div>
 
