@@ -34,21 +34,21 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.35.0</strong> (<code>versionCode</code> 44) · 29 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.35.0.apk">Descargar RouteViajero v9.35.0 (APK)</a></p>
+    <p><strong>Versión 9.36.0</strong> (<code>versionCode</code> 45) · 29 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.36.0.apk">Descargar RouteViajero v9.36.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>447A7793C27DA2CADE0B9F128F76130CB68D04D6253CAB9067A91BE5DC9E89B7</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.35.0.apk.sha256">RouteViajero-v9.35.0.apk.sha256</a>.</p>
-    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.34.0.apk">RouteViajero v9.34.0</a> (<a href="downloads/RouteViajero-v9.34.0.apk.sha256">SHA-256</a>).</p>
+    <p><code>CD16E42E9C35F44AEC1A5D52FFA501BD8345ADC352C3F88517B577A6CD775DFA</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.36.0.apk.sha256">RouteViajero-v9.36.0.apk.sha256</a>.</p>
+    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.35.0.apk">RouteViajero v9.35.0</a> (<a href="downloads/RouteViajero-v9.35.0.apk.sha256">SHA-256</a>).</p>
   </div>
 
-  <h2>Novedades de la versión 9.35.0</h2>
+  <h2>Novedades de la versión 9.36.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Cambiar la fecha de un gasto:</strong> al editar un gasto real se puede elegir otra fecha dentro del viaje con el calendario, conservando importe, nota y categoría. El gasto desaparece del día de origen y pasa al día de destino.</li>
-      <li><strong>Validación en emulador API 36:</strong> actualización desde 9.34.0 conservando viajes y Room v16; un gasto de 12,50 € de Comida del 28 de diciembre se movió al 29 con el selector de fecha y quedó en Room como <code>2026-12-29|1250||food</code>, con el día 28 ya sin registros.</li>
-      <li><strong>Pruebas:</strong> 445 pruebas JVM (310 de <code>:core</code> y 135 de <code>:app</code>), 0 fallos; Lint sin errores. La persistencia comprueba que mover la fecha conserva categoría e importe y traslada los totales entre días.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> categorías de gastos con Room v16, vistas previas de Hoy sin espera de red, bloque de compras en el itinerario generado, rotaciones de tres días al generar, bloques de compras y tiempo libre por día, fotos de restaurante en comidas, radar «Cerca de ti», «Reservas fijas» solo con reservas reales, creación y borrado atómicos del borrador, ritmo por día con Room v14 y límite de presupuesto editable.</li>
+      <li><strong>Desglose diario por categoría:</strong> el diálogo de gastos muestra, bajo el total del día, cuánto se ha gastado en cada categoría con gasto («Por categoría: Comida 12,50 € · Transporte 3,00 €»). Solo suma los gastos de esa fecha.</li>
+      <li><strong>Validación en emulador API 36:</strong> actualización desde 9.35.0 conservando viajes y Room v16; con dos gastos del día (Comida 12,50 € y Transporte 3,00 €) el diálogo mostró el total de 15,50 € y el desglose por categoría, y cada fila conservó su categoría.</li>
+      <li><strong>Pruebas:</strong> 447 pruebas JVM (311 de <code>:core</code> y 136 de <code>:app</code>), 0 fallos; Lint sin errores. Nuevas comprobaciones de suma por categoría en dominio y de texto del desglose.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> cambio de fecha de gastos con calendario, categorías de gastos con Room v16, vistas previas de Hoy sin espera de red, bloque de compras en el itinerario generado, rotaciones de tres días al generar, bloques de compras y tiempo libre por día, fotos de restaurante en comidas, radar «Cerca de ti», «Reservas fijas» solo con reservas reales, creación y borrado atómicos del borrador, ritmo por día con Room v14 y límite de presupuesto editable.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -56,9 +56,9 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.35.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.35.0.apk</code>.</li>
-      <li>Se conserva la versión anterior 9.34.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.36.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.36.0.apk</code>.</li>
+      <li>Se conserva la versión anterior 9.35.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
     </ul>
   </div>
 
