@@ -34,22 +34,21 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.30.0</strong> (<code>versionCode</code> 39) · 29 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.30.0.apk">Descargar RouteViajero v9.30.0 (APK)</a></p>
+    <p><strong>Versión 9.31.0</strong> (<code>versionCode</code> 40) · 29 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.31.0.apk">Descargar RouteViajero v9.31.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>0C5350A1DD45CAE9CAAE51AA704CB6DAA8C1E49FFA39EABB8103A86661574FC8</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.30.0.apk.sha256">RouteViajero-v9.30.0.apk.sha256</a>.</p>
-    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.29.0.apk">RouteViajero v9.29.0</a> (<a href="downloads/RouteViajero-v9.29.0.apk.sha256">SHA-256</a>).</p>
+    <p><code>9E031FA4C85DD6ECBA7DD3E10C17001DA7E593E86D643891E7C271072D7E536D</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.31.0.apk.sha256">RouteViajero-v9.31.0.apk.sha256</a>.</p>
+    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.30.0.apk">RouteViajero v9.30.0</a> (<a href="downloads/RouteViajero-v9.30.0.apk.sha256">SHA-256</a>).</p>
   </div>
 
-  <h2>Novedades de la versión 9.30.0</h2>
+  <h2>Novedades de la versión 9.31.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Compras y tiempo libre por día en el asistente:</strong> en el paso «Jornada y movilidad» se puede reservar un bloque de 1, 2 o 3 horas de «Compras» o «Tiempo libre» para cada fecha. El resumen lo muestra antes de crear el viaje y el bloque se guarda en Room v15 con una migración no destructiva.</li>
-      <li><strong>Planificación coherente:</strong> el planificador ancla el bloque al final de la jornada; las visitas, comidas y reservas se colocan antes sin solaparlo, y si no caben quedan sin programar con su motivo. Si el bloque coincide con una reserva fija se omite con un aviso y la reserva se conserva.</li>
-      <li><strong>Validación en emulador API 36:</strong> se actualizó la 9.29.0 a la 9.30.0 sobre la instalación existente: Room migró de v14 a v15 conservando los viajes (`PRAGMA user_version` = 15). En el asistente se seleccionaron bloques de compras de 2 h y el resumen mostró «Compras y tiempo libre: Mié 27 ene compras (2 h), Jue 28 ene compras (2 h)»; el viaje creado guardó `2027-01-27=shopping:120|2027-01-28=shopping:120`. El emulador se cerró al terminar.</li>
-      <li><strong>Pruebas:</strong> 442 pruebas JVM (308 de <code>:core</code> y 134 de <code>:app</code>); nuevas <code>DayLeisurePlanTest</code> (3) y casos de persistencia/migración 6→15 y de borrador.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> fotos de restaurante en paradas de comida de Hoy e itinerario, radar «Cerca de ti», «Reservas fijas» con solo reservas reales, día de descanso e historial, rotación de tres días al reorganizar, creación y borrado atómicos del borrador, ritmo por día con Room v14, límite de presupuesto editable, gastos reales con aviso sin bloquear y Room v13 con gastos.</li>
+      <li><strong>Optimización entre tres días al generar:</strong> si ninguna reubicación ni intercambio de dos días mejora el plan inicial, el planificador prueba rotaciones cíclicas de una visita entre tres días (ambos sentidos), con búsqueda acotada a 4000 comprobaciones. Respeta horarios de apertura, reservas fijas, comidas, ventanas y límite de caminata, y solo acepta mejoras estrictas de tiempo de traslado, distancia y equilibrio de carga.</li>
+      <li><strong>Pruebas:</strong> 443 pruebas JVM (309 de <code>:core</code> y 134 de <code>:app</code>); nuevo caso en <code>CrossDayOptimizationTest</code> con matriz 3×3 donde la rotación reduce el coste de 30 a 21 frente a movimientos e intercambios que no mejoran.</li>
+      <li><strong>Validación en emulador API 36:</strong> se instaló la 9.31.0 sobre la 9.30.0 conservando los viajes y la base Room v15; la app abrió en «Tus viajes» sin errores y mantuvo el viaje con bloques de compras.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> bloques de compras y tiempo libre por día (Room v15), fotos de restaurante en comidas, radar «Cerca de ti», «Reservas fijas» solo con reservas reales, día de descanso e historial, creación y borrado atómicos del borrador, ritmo por día con Room v14, límite de presupuesto editable y gastos reales con aviso sin bloquear.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -57,9 +56,9 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.30.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.30.0.apk</code>.</li>
-      <li>Se conserva la versión anterior 9.29.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.31.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.31.0.apk</code>.</li>
+      <li>Se conserva la versión anterior 9.30.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
     </ul>
   </div>
 
