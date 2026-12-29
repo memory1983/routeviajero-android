@@ -34,20 +34,20 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.26.0</strong> (<code>versionCode</code> 35) · 29 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.26.0.apk">Descargar RouteViajero v9.26.0 (APK)</a></p>
+    <p><strong>Versión 9.27.0</strong> (<code>versionCode</code> 36) · 29 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.27.0.apk">Descargar RouteViajero v9.27.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>3E1B8750227FD7BC251227F7D641C95F084CEB3FED62E3D6798D76C56636DDD9</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.26.0.apk.sha256">RouteViajero-v9.26.0.apk.sha256</a>.</p>
+    <p><code>DA72CBB308CAC9B07B7291D0CF2CFC8C3873F64A74D86FCF73BE0D1A5C224AB0</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.27.0.apk.sha256">RouteViajero-v9.27.0.apk.sha256</a>.</p>
   </div>
 
-  <h2>Novedades de la versión 9.26.0</h2>
+  <h2>Novedades de la versión 9.27.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Rotación de tres días al reorganizar:</strong> cuando ninguna reubicación individual ni ningún intercambio de dos visitas entre dos días mejora el plan, «Reorganizar varios días» prueba ahora rotaciones cíclicas de una visita pendiente entre tres días distintos (en ambos sentidos). Respeta ventanas horarias, aperturas, anclas completadas o fijas, comidas y límite de caminata, y solo acepta la rotación si reduce estrictamente el coste total (minutos de traslado, metros y equilibrio de carga).</li>
-      <li><strong>Búsqueda acotada y atómica:</strong> la búsqueda de rotaciones se limita de forma determinista a 4000 combinaciones por iteración para no disparar el tiempo de respuesta; la vista previa y el guardado de los tres días siguen usando la misma transacción y deshacer que el resto de reorganizaciones.</li>
-      <li><strong>Pruebas:</strong> 430 pruebas JVM (301 de <code>:core</code> y 129 de <code>:app</code>); nueva prueba de planificación con una matriz 3×3 donde los movimientos individuales y los intercambios no mejoran (empate o peor) pero la rotación de tres días baja el coste de 30 a 21 y conserva anclas e identidades.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> creación del viaje y borrado del borrador atómicos, ritmo por día con Room v14, límite de presupuesto editable desde Itinerario y Hoy, reanudación real del borrador con aviso «paso X de 6», creación única protegida, gastos reales por persona y día con aviso sin bloquear, Room v13 con gastos, zona horaria del destino en Hoy, historial de visitas, explicación del día de descanso y próxima jornada, optimización exacta por bloques, días de descanso, borrador completo, movilidad reducida, horario por día, motivos persistentes, detalle de foto, fotos OSM y empaquetadas, rutas reales OSRM de respaldo y generación automática del recorrido.</li>
+      <li><strong>«Reservas fijas» en Hoy solo muestra reservas reales:</strong> la tarjeta ya no incluye los bloques informativos del día (descanso, llegada, salida, traslado o alojamiento), que también se guardan como fijos. En un día de descanso ya no aparece «09:00 · Día de descanso» como si fuera una reserva; solo se listan visitas y comidas fijadas.</li>
+      <li><strong>Auditoría visual en emulador API 36:</strong> se revisó el mapa (marcadores, trazos estimados, selector de días, panel inferior y avisos; las teselas base no cargaron porque el emulador no resolvía <code>server.arcgisonline.com</code>, error DNS ajeno a la app), el día de descanso en Itinerario y Hoy, y el historial de visitas en Perfil tras marcar el Duomo como hecho (entrada «Manual · 29 dic 2026», pasaporte con 1 visita y versión real 9.27.0).</li>
+      <li><strong>Pruebas:</strong> 432 pruebas JVM (301 de <code>:core</code> y 131 de <code>:app</code>); nueva `HoyReservationFilterTest` (2) que excluye bloques FREE, TRANSFER y LODGING y conserva solo visitas y comidas fijadas.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> rotación de tres días al reorganizar, creación y borrado atómicos del borrador, ritmo por día con Room v14, límite de presupuesto editable desde Itinerario y Hoy, reanudación real del borrador con aviso «paso X de 6», gastos reales por persona y día con aviso sin bloquear, Room v13 con gastos, zona horaria del destino en Hoy, historial de visitas, optimización exacta por bloques, días de descanso, borrador completo, movilidad reducida, horario por día, motivos persistentes, detalle de foto, fotos OSM y empaquetadas, rutas reales OSRM de respaldo y generación automática del recorrido.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -55,8 +55,8 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.26.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.26.0.apk</code>.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.27.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.27.0.apk</code>.</li>
     </ul>
   </div>
 
