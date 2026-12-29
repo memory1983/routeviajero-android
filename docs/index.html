@@ -34,20 +34,20 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.28.0</strong> (<code>versionCode</code> 37) · 29 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.28.0.apk">Descargar RouteViajero v9.28.0 (APK)</a></p>
+    <p><strong>Versión 9.29.0</strong> (<code>versionCode</code> 38) · 29 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.29.0.apk">Descargar RouteViajero v9.29.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>7792DD953411270B2AC131555497B26F851E4329C7E5C860A86E97DCD40C4169</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.28.0.apk.sha256">RouteViajero-v9.28.0.apk.sha256</a>.</p>
+    <p><code>D30B7B3FA07951D398FC101881B05EC3AB8FB00DDABD267F379E2CF3B3D3A764</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.29.0.apk.sha256">RouteViajero-v9.29.0.apk.sha256</a>.</p>
   </div>
 
-  <h2>Novedades de la versión 9.28.0</h2>
+  <h2>Novedades de la versión 9.29.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Radar «Cerca de ti» en Hoy:</strong> cuando quedan visitas o comidas pendientes hoy, la pantalla Hoy muestra una tarjeta con las tres más cercanas ordenadas por distancia a pie desde tu ubicación, con distancia y tiempo aproximados. El botón «Usar mi ubicación» pide el permiso de ubicación en contexto (nunca al arrancar) y lee una posición puntual; si falta permiso o ubicación lo explica sin bloquear.</li>
-      <li><strong>Validación en emulador API 36:</strong> con la 9.28.0 instalada sobre la 9.27.0 y el 28 de diciembre como día activo, se concedió ubicación y se fijó Florencia (11,2550, 43,7700); «Cerca de ti» mostró «Comida en All'Antico Vinaio · 126 m · 2 min a pie», «Campanile de Giotto · 393 m · 5 min a pie» y «Cena en Trattoria Mario · 887 m · 12 min a pie».</li>
-      <li><strong>Pruebas:</strong> 435 pruebas JVM (304 de <code>:core</code> y 131 de <code>:app</code>); nueva `NearbyStopsTest` (3) que comprueba orden por distancia, límite, exclusión de completadas/omitidas/sin ubicación y ausencia de resultados sin ubicación o límite.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> «Reservas fijas» solo con reservas reales, auditoría visual de mapa, día de descanso e historial, rotación de tres días al reorganizar, creación y borrado atómicos del borrador, ritmo por día con Room v14, límite de presupuesto editable desde Itinerario y Hoy, reanudación real del borrador con aviso «paso X de 6», gastos reales con aviso sin bloquear, Room v13 con gastos, zona horaria del destino en Hoy, historial de visitas, optimización exacta por bloques, días de descanso, borrador completo, movilidad reducida, horario por día, motivos persistentes, detalle de foto, fotos OSM y empaquetadas, rutas reales OSRM de respaldo y generación automática del recorrido.</li>
+      <li><strong>Fotos en paradas de comida:</strong> la tarjeta «A continuación» de Hoy y la ficha de parada seleccionada del itinerario ya usan la foto del restaurante cuando la parada es una comida. Antes solo buscaban fotos de lugares y mostraban «Sin fotografía autorizada» aunque el restaurante tuviera una foto del catálogo. La lista de lugares agrupados del mapa también aplica el mismo criterio.</li>
+      <li><strong>Validación en emulador API 36:</strong> con la 9.29.0 instalada sobre la 9.28.0 y el 28 de diciembre como día activo, la tarjeta de «Comida en All'Antico Vinaio» en Hoy muestra la fotografía real del local (incluida en el APK) en lugar del marcador de ausencia.</li>
+      <li><strong>Pruebas:</strong> 438 pruebas JVM (304 de <code>:core</code> y 134 de <code>:app</code>); nueva <code>StopPhotoTest</code> (3) que comprueba foto de lugar, foto de restaurante en comidas y marcador honesto cuando no hay foto autorizada.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> radar «Cerca de ti» en Hoy, «Reservas fijas» solo con reservas reales, auditoría visual de mapa, día de descanso e historial, rotación de tres días al reorganizar, creación y borrado atómicos del borrador, ritmo por día con Room v14, límite de presupuesto editable desde Itinerario y Hoy, reanudación real del borrador con aviso «paso X de 6», gastos reales con aviso sin bloquear, Room v13 con gastos, zona horaria del destino en Hoy, historial de visitas, optimización exacta por bloques, días de descanso, borrador completo, movilidad reducida, horario por día, motivos persistentes, detalle de foto, fotos OSM y empaquetadas, rutas reales OSRM de respaldo y generación automática del recorrido.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -55,8 +55,8 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.28.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.28.0.apk</code>.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.29.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.29.0.apk</code>.</li>
     </ul>
   </div>
 
