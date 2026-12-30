@@ -34,21 +34,21 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.41.0</strong> (<code>versionCode</code> 50) · 30 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.41.0.apk">Descargar RouteViajero v9.41.0 (APK)</a></p>
+    <p><strong>Versión 9.42.0</strong> (<code>versionCode</code> 51) · 30 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.42.0.apk">Descargar RouteViajero v9.42.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>9950465189DF7C08A147048AA0D1290625174B24F4055804AABB6FC598190FF0</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.41.0.apk.sha256">RouteViajero-v9.41.0.apk.sha256</a>.</p>
-    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.40.0.apk">RouteViajero v9.40.0</a> (<a href="downloads/RouteViajero-v9.40.0.apk.sha256">SHA-256</a>).</p>
+    <p><code>8E984C3CBF2B99647374C90ACCE7C2F13C09148FF756E50C03DB279CD558190B</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.42.0.apk.sha256">RouteViajero-v9.42.0.apk.sha256</a>.</p>
+    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.41.0.apk">RouteViajero v9.41.0</a> (<a href="downloads/RouteViajero-v9.41.0.apk.sha256">SHA-256</a>).</p>
   </div>
 
-  <h2>Novedades de la versión 9.41.0</h2>
+  <h2>Novedades de la versión 9.42.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Llegada y salida del destino en edición y replanificación:</strong> la hora de llegada del destino acota el inicio del día de llegada y la hora de salida acota el fin del día de salida, con la misma prioridad que el planificador. Se aplica al editar y regenerar el itinerario, en Hoy y en la reorganización entre días; antes esas rutas podían programar paradas antes de la llegada o después de la salida.</li>
-      <li><strong>Grupos de marcadores validados en emulador API 36:</strong> al añadir el Baptisterio de San Juan al viaje de demostración y regenerar, el día 2 mostró 5 paradas y el mapa un marcador «+2»; al pulsarlo se abrió «2 lugares en este punto» con «Campanile de Giotto · Monumento · 16:28 · 45 min» y «Baptisterio de San Juan · Monumento · 17:23 · 30 min» con sus fotos, y al elegir un miembro se abrió su ficha (17:23 · 30 min · Pendiente) con Navegar, Duración y Cerrar. Actualizada desde 9.40.0 conservando 7 viajes, 4 gastos y Room v17; el diálogo volvió a funcionar en 9.41.0.</li>
-      <li><strong>Pruebas:</strong> 464 pruebas JVM (321 de <code>:core</code> y 143 de <code>:app</code>), 0 fallos; Lint sin errores. Nueva comprobación de llegada/salida del destino en la prioridad de inicio y fin de jornada.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> fin de jornada unificado con el ritmo por fecha, resumen de gastos del viaje por divisa y categoría, gastos en otras divisas con Room v17, or-opt tras 2-opt en bloques grandes, desglose diario por categoría, cambio de fecha de gastos con calendario, vistas previas de Hoy sin espera de red, bloque de compras en el itinerario generado, rotaciones de tres días al generar, bloques de compras y tiempo libre por día, fotos de restaurante en comidas, radar «Cerca de ti», «Reservas fijas» solo con reservas reales, creación y borrado atómicos del borrador, ritmo por día con Room v14 y límite de presupuesto editable.</li>
+      <li><strong>Horario real de restaurantes al editar, regenerar y replanificar:</strong> las paradas de comida y cena usan el horario de apertura de su restaurante igual que el planificador; antes las rutas de edición, regeneración y replanificación solo consultaban el horario de lugares y podían mover una comida fuera de su franja. Nueva función común `stopOpeningHours` usada en Itinerario, Hoy y la reorganización entre días.</li>
+      <li><strong>Pruebas:</strong> 465 pruebas JVM (322 de <code>:core</code> y 143 de <code>:app</code>), 0 fallos; Lint sin errores. Nueva comprobación de que visitas y comidas reciben el horario correcto de lugar o restaurante, sin heredarlo de forma indebida.</li>
+      <li><strong>Validación en emulador API 36:</strong> actualización desde 9.41.0 conservando 7 viajes, 4 gastos y Room v17; el itinerario de «Florencia en primavera» mantuvo el día 28 con 5 paradas y los gastos existentes. No hay cambios visuales; la corrección está cubierta por pruebas JVM y el emulador se cerró al terminar.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> llegada y salida del destino respetadas al editar y replanificar, fin de jornada unificado con el ritmo por fecha, resumen de gastos del viaje por divisa y categoría, gastos en otras divisas con Room v17, or-opt tras 2-opt en bloques grandes, desglose diario por categoría, cambio de fecha de gastos con calendario, vistas previas de Hoy sin espera de red, bloque de compras en el itinerario generado, rotaciones de tres días al generar, bloques de compras y tiempo libre por día, fotos de restaurante en comidas, radar «Cerca de ti», «Reservas fijas» solo con reservas reales, creación y borrado atómicos del borrador, ritmo por día con Room v14 y límite de presupuesto editable.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -56,9 +56,9 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.41.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.41.0.apk</code>.</li>
-      <li>Se conserva la versión anterior 9.40.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.42.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.42.0.apk</code>.</li>
+      <li>Se conserva la versión anterior 9.41.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
     </ul>
   </div>
 
