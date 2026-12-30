@@ -34,21 +34,20 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.39.0</strong> (<code>versionCode</code> 48) · 30 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.39.0.apk">Descargar RouteViajero v9.39.0 (APK)</a></p>
+    <p><strong>Versión 9.40.0</strong> (<code>versionCode</code> 49) · 30 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.40.0.apk">Descargar RouteViajero v9.40.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>2F4088FB723B99E231285E89E64BCF2DC2BAF24719D744F882EAE13BD54A4EC9</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.39.0.apk.sha256">RouteViajero-v9.39.0.apk.sha256</a>.</p>
-    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.38.0.apk">RouteViajero v9.38.0</a> (<a href="downloads/RouteViajero-v9.38.0.apk.sha256">SHA-256</a>).</p>
+    <p><code>299F779331CF1D852017990284A6B91B9579848A6EE1DB94C08752D8644FBB0E</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.40.0.apk.sha256">RouteViajero-v9.40.0.apk.sha256</a>.</p>
+    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.39.0.apk">RouteViajero v9.39.0</a> (<a href="downloads/RouteViajero-v9.39.0.apk.sha256">SHA-256</a>).</p>
   </div>
 
-  <h2>Novedades de la versión 9.39.0</h2>
+  <h2>Novedades de la versión 9.40.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Resumen de gastos del viaje:</strong> el diálogo de gastos del itinerario y de Hoy incorpora «Resumen del viaje». Muestra el total en euros por persona, las demás divisas sin convertir, cuántos gastos y días con gastos hay y el desglose por categoría separado por divisa, de todo el viaje y sin tipos de cambio inventados.</li>
-      <li><strong>Validación en emulador API 36:</strong> actualización desde 9.38.0 conservando 7 viajes y 4 gastos (12,50 € + 3,00 € + 12,50 € en EUR y 20,00 US$ en USD), con Room v17. Al abrir «Gastos del día → Resumen del viaje» se mostró «Total en euros: 28,00 € por persona», «Otras divisas (sin convertir): 20,00 US$», «4 gastos en 2 días con gastos», «Por categoría (EUR): Comida 25,00 € · Transporte 3,00 €» y «Por categoría (USD): Comida 20,00 US$».</li>
-      <li><strong>Pruebas:</strong> 459 pruebas JVM (317 de <code>:core</code> y 142 de <code>:app</code>), 0 fallos; Lint sin errores. Nuevas comprobaciones de dominio y texto del resumen del viaje y de que Hoy recibe todos los gastos para el resumen.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> gastos en otras divisas con Room v17, or-opt tras 2-opt en bloques grandes, desglose diario por categoría, cambio de fecha de gastos con calendario, categorías de gastos, vistas previas de Hoy sin espera de red, bloque de compras en el itinerario generado, rotaciones de tres días al generar, bloques de compras y tiempo libre por día, fotos de restaurante en comidas, radar «Cerca de ti», «Reservas fijas» solo con reservas reales, creación y borrado atómicos del borrador, ritmo por día con Room v14 y límite de presupuesto editable.</li>
+      <li><strong>Fin de jornada coherente con el ritmo por fecha:</strong> la prioridad es ahora única en generación, edición de paradas, regeneración, replanificación de Hoy (reorganizar y retrasar) y reorganización entre días: ventana propia del día &gt; ritmo por fecha &gt; hora de fin global &gt; ritmo global. Antes la edición y la replanificación podían ignorar el ritmo propio de la fecha si el día no tenía ventana guardada.</li>
+      <li><strong>Validación:</strong> 463 pruebas JVM (320 de <code>:core</code> y 143 de <code>:app</code>), 0 fallos; Lint sin errores. Nuevas pruebas de la prioridad de fin de jornada y de que una fecha con ritmo relajado acota la replanificación aunque el viaje sea intenso. En emulador API 36 se actualizó desde 9.39.0 conservando 7 viajes y 4 gastos con Room v17; el itinerario mostró los gastos y datos existentes. No hay cambios visuales; la corrección se valida con pruebas JVM y el emulador se cerró al terminar.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> resumen de gastos del viaje por divisa y categoría, gastos en otras divisas con Room v17, or-opt tras 2-opt en bloques grandes, desglose diario por categoría, cambio de fecha de gastos con calendario, vistas previas de Hoy sin espera de red, bloque de compras en el itinerario generado, rotaciones de tres días al generar, bloques de compras y tiempo libre por día, fotos de restaurante en comidas, radar «Cerca de ti», «Reservas fijas» solo con reservas reales, creación y borrado atómicos del borrador, ritmo por día con Room v14 y límite de presupuesto editable.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -56,9 +55,9 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.39.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.39.0.apk</code>.</li>
-      <li>Se conserva la versión anterior 9.38.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.40.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.40.0.apk</code>.</li>
+      <li>Se conserva la versión anterior 9.39.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
     </ul>
   </div>
 
