@@ -34,22 +34,22 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.48.0</strong> (<code>versionCode</code> 57) · 30 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.48.0.apk">Descargar RouteViajero v9.48.0 (APK)</a></p>
+    <p><strong>Versión 9.49.0</strong> (<code>versionCode</code> 58) · 30 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.49.0.apk">Descargar RouteViajero v9.49.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>939499B01880EF2543E27060F18805B8A796FDCE8540E060DE7440C0C75F3D9B</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.48.0.apk.sha256">RouteViajero-v9.48.0.apk.sha256</a>.</p>
-    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.47.0.apk">RouteViajero v9.47.0</a> (<a href="downloads/RouteViajero-v9.47.0.apk.sha256">SHA-256</a>).</p>
+    <p><code>26C8C945DDD131E7215018C4E226EB1D52A5649FE66D1E697202B63F82C0DED4</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.49.0.apk.sha256">RouteViajero-v9.49.0.apk.sha256</a>.</p>
+    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.48.0.apk">RouteViajero v9.48.0</a> (<a href="downloads/RouteViajero-v9.48.0.apk.sha256">SHA-256</a>).</p>
   </div>
 
-  <h2>Novedades de la versión 9.48.0</h2>
+  <h2>Novedades de la versión 9.49.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Duraciones personalizadas de paradas:</strong> el diálogo «Duración» —compartido por la lista del día y la ficha de la parada seleccionada— mantiene las duraciones frecuentes (15 min a 4 h) y añade un campo para escribir cualquier duración entre 5 y 720 minutos. Valida la entrada antes de guardar y avisa si el número queda fuera de rango.</li>
-      <li><strong>Recálculo real y persistencia:</strong> al guardar, el ViewModel recalcula el reloj del día con el nuevo valor respetando horarios, comidas, reservas y el resto de paradas; la duración exacta se guarda en Room. Si el cambio no cabe, no se modifica nada y se explica el motivo.</li>
-      <li><strong>Validación en emulador API 36:</strong> actualización desde 9.47.0 conservando 7 viajes, 4 gastos y Room v17. En «Florencia en primavera» se abrió el menú de Galería Uffizi → «Cambiar duración»: el diálogo mostró las duraciones frecuentes y el campo con 180. Al escribir 999 apareció «Escribe un número entre 5 y 720» y Guardar no cerró el diálogo; con 95 se guardó y la parada pasó a «1 h 35 min» a las 09:00, conservando el bloque de Compras de las 18:00. La ficha de la parada seleccionada abrió el mismo diálogo precargado con 95.</li>
-      <li><strong>Pruebas:</strong> 478 pruebas JVM (327 de <code>:core</code> y 151 de <code>:app</code>), 0 fallos; Lint sin errores. Nuevas pruebas de interpretación de minutos (límites 5 y 720, texto inválido) y de ViewModel/Room con duración personalizada de 135 min, recálculo del reloj y rechazo de 721 min sin cambios.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> añadir lugares guardados de Descubrir a un día concreto, bloques de compras y tiempo libre editables desde el itinerario, llegada y salida en viajes de un solo día, selección de lugares acotada por duración, separación de filtros activos y selección, horario real de restaurantes, fin de jornada unificado con el ritmo por fecha, grupos de marcadores validados en emulador, resumen de gastos del viaje, gastos en otras divisas con Room v17, or-opt, desglose diario por categoría, cambio de fecha de gastos, categorías, vistas previas de Hoy, rotaciones de tres días, radar «Cerca de ti», creación y borrado atómicos del borrador, ritmo por día con Room v14 y límite de presupuesto editable.</li>
+      <li><strong>Notas personales en las paradas:</strong> el menú de cada parada (visitas y comidas) ofrece «Añadir nota» / «Editar nota», y la ficha de la parada seleccionada incluye el botón «Nota». El diálogo permite escribir hasta 300 caracteres, muestra el contador y permite vaciar la nota para quitarla.</li>
+      <li><strong>Visibles y sin tocar el horario:</strong> la nota aparece en la tarjeta de la lista y en la ficha de la parada. Se guarda en Room con una escritura condicional que no recalcula horarios, no avanza la revisión de la fila y no altera el resto de paradas; si la nota cambió desde que se leyó, se rechaza sin sobrescribirla.</li>
+      <li><strong>Validación en emulador API 36:</strong> actualización desde 9.48.0 conservando 7 viajes, 4 gastos y Room v17. En «Florencia en primavera», día 4, se añadió a Galería Uffizi la nota «Reserva 1234 - entrada 10:00»: el diálogo mostró el contador 28/300 y, al guardar, la nota apareció en la tarjeta y en la ficha mientras la parada mantenía 1 h 35 min a las 09:00, `durationMinutes=95`, `rowRevision=1` y el bloque de Compras de las 18:00 intacto.</li>
+      <li><strong>Pruebas:</strong> 482 pruebas JVM (327 de <code>:core</code> y 155 de <code>:app</code>), 0 fallos; Lint sin errores. Nuevas pruebas de normalización de notas (espacios, acentos, máximo de 300 y borrado) y de ViewModel/Room para añadir, editar y quitar la nota sin mover el reloj ni la revisión, y para rechazar una edición obsoleta sin pisar la nota vigente.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> duraciones personalizadas entre 5 y 720 minutos, añadir lugares guardados de Descubrir a un día concreto, bloques de compras y tiempo libre editables desde el itinerario, llegada y salida en viajes de un solo día, selección de lugares acotada por duración, separación de filtros activos y selección, horario real de restaurantes, fin de jornada unificado con el ritmo por fecha, grupos de marcadores validados en emulador, resumen de gastos del viaje, gastos en otras divisas con Room v17, or-opt, desglose diario por categoría, cambio de fecha de gastos, categorías, vistas previas de Hoy, rotaciones de tres días, radar «Cerca de ti», creación y borrado atómicos del borrador, ritmo por día con Room v14 y límite de presupuesto editable.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -57,9 +57,9 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.48.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.48.0.apk</code>.</li>
-      <li>Se conserva la versión anterior 9.47.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.49.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.49.0.apk</code>.</li>
+      <li>Se conserva la versión anterior 9.48.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
     </ul>
   </div>
 
