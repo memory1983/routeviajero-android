@@ -34,21 +34,21 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.61.0</strong> (<code>versionCode</code> 70) · 31 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.61.0.apk">Descargar RouteViajero v9.61.0 (APK)</a></p>
+    <p><strong>Versión 9.62.0</strong> (<code>versionCode</code> 71) · 31 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.62.0.apk">Descargar RouteViajero v9.62.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>A289DB28FE39DDEB62B379B8B2353642B2270F22D572039E41870F378CCF6DC0</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.61.0.apk.sha256">RouteViajero-v9.61.0.apk.sha256</a>.</p>
-    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.60.0.apk">RouteViajero v9.60.0</a> (<a href="downloads/RouteViajero-v9.60.0.apk.sha256">SHA-256</a>).</p>
+    <p><code>B54BA69B0CC00A00DCE009FC219BFA11B04FF1625E2D509E282DE250FD27D2FE</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.62.0.apk.sha256">RouteViajero-v9.62.0.apk.sha256</a>.</p>
+    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.61.0.apk">RouteViajero v9.61.0</a> (<a href="downloads/RouteViajero-v9.61.0.apk.sha256">SHA-256</a>).</p>
   </div>
 
-  <h2>Novedades de la versión 9.61.0</h2>
+  <h2>Novedades de la versión 9.62.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Sin parpadeo de «Todavía no hay itinerario»:</strong> al abrir la pantalla de Itinerario se carga una vez el plan guardado antes de mostrar el contenido y después se sigue observando Room; si el viaje ya tiene plan, los días aparecen en el primer estado tras la carga en lugar de mostrar un instante la pantalla vacía.</li>
-      <li><strong>Misma lógica centralizada:</strong> se extrajo <code>applyDays</code> para aplicar días, marcadores, trazados, meriendas, día seleccionado y visibilidad desde la carga inicial y desde el Flow de Room, sin duplicar reglas.</li>
-      <li><strong>Validación:</strong> 508 pruebas JVM (336 de <code>:core</code> y 172 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias). Nueva prueba en <code>MapDragOrderTest</code> (+1) comprueba que al terminar la carga inicial el plan guardado ya está presente con sus visitas. En emulador API 36 se instaló sobre 9.60.0 conservando 7 viajes, 4 gastos y Room v17; al abrir «Florencia en primavera» no apareció la pantalla vacía y el plan de 5 días estuvo disponible.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> destinos consecutivos sin solape, añadir viajes de ejemplo que falten, fotos empaquetadas de Madrid y Washington, catálogo local de las cuatro ciudades, búsqueda de ciudades locales sin espera de red, fotos verificadas de Wikimedia Commons, itinerario compartido con duraciones, precios y ciudad por día, archivar y restaurar viajes, renombrar viaje, reordenación de visitas del mismo día al reorganizar varios días, confirmación antes de eliminar una parada, ritmo por día editable, notas personales, duraciones personalizadas 5-720 min, añadir lugares guardados a un día concreto, bloques de compras y tiempo libre editables, llegada y salida, selección acotada, fin de jornada unificado, resumen de gastos, gastos en otras divisas con Room v17, or-opt, vistas previas de Hoy, rotaciones de tres días, radar «Cerca de ti» y el resto de mejoras anteriores.</li>
+      <li><strong>Hoy sin parpadeo de pantalla vacía:</strong> al abrir «Hoy» se cargan primero los días, visitas y gastos guardados y se aplica la jornada antes de quitar el indicador de carga; si el viaje ya tiene plan, no aparece un instante «Todavía no hay un plan para hoy» con el botón «Generar itinerario».</li>
+      <li><strong>Misma protección que Itinerario:</strong> se mantiene la carga síncrona inicial del plan en Itinerario y ahora Hoy aplica el mismo patrón con `applyDay` antes de observar Room.</li>
+      <li><strong>Validación:</strong> 509 pruebas JVM (336 de <code>:core</code> y 173 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias). Nueva prueba en <code>HoyMultiDayReplanTest</code> (+1) comprueba que al terminar la carga inicial la jornada y la próxima parada ya están presentes. En emulador API 36 se instaló sobre 9.61.0 conservando 7 viajes, 4 gastos y Room v17; «Hoy» mostró el viaje sin mensaje vacío.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> itinerario sin parpadeo inicial, destinos consecutivos sin solape, añadir viajes de ejemplo que falten, fotos empaquetadas de Madrid y Washington, catálogo local de cuatro ciudades, búsqueda de ciudades locales sin espera de red, fotos verificadas de Wikimedia Commons, itinerario compartido con duraciones, precios y ciudad por día, archivar y restaurar viajes, renombrar viaje, reordenación de visitas del mismo día al reorganizar varios días, confirmación antes de eliminar una parada, ritmo por día editable, notas personales, duraciones personalizadas 5-720 min, añadir lugares guardados a un día concreto, bloques de compras y tiempo libre editables, llegada y salida, selección acotada, fin de jornada unificado, resumen de gastos, gastos en otras divisas con Room v17, or-opt, vistas previas de Hoy, rotaciones de tres días, radar «Cerca de ti» y el resto de mejoras anteriores.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -56,9 +56,9 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.61.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.61.0.apk</code>.</li>
-      <li>Se conserva la versión anterior 9.60.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.62.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.62.0.apk</code>.</li>
+      <li>Se conserva la versión anterior 9.61.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
     </ul>
   </div>
 
