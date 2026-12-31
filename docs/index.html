@@ -34,22 +34,21 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.51.0</strong> (<code>versionCode</code> 60) · 31 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.51.0.apk">Descargar RouteViajero v9.51.0 (APK)</a></p>
+    <p><strong>Versión 9.52.0</strong> (<code>versionCode</code> 61) · 31 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.52.0.apk">Descargar RouteViajero v9.52.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>49FFF5B2E784ACF549705D3636ADA8A58A41F3924E0359CBE1925123750DA1C8</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.51.0.apk.sha256">RouteViajero-v9.51.0.apk.sha256</a>.</p>
-    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.50.0.apk">RouteViajero v9.50.0</a> (<a href="downloads/RouteViajero-v9.50.0.apk.sha256">SHA-256</a>).</p>
+    <p><code>BC23F3CA4F14CD2A059D826A8D64B3C049D5C310A414BF4951C0F9FC86019D62</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.52.0.apk.sha256">RouteViajero-v9.52.0.apk.sha256</a>.</p>
+    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.51.0.apk">RouteViajero v9.51.0</a> (<a href="downloads/RouteViajero-v9.51.0.apk.sha256">SHA-256</a>).</p>
   </div>
 
-  <h2>Novedades de la versión 9.51.0</h2>
+  <h2>Novedades de la versión 9.52.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Confirmación antes de eliminar una parada:</strong> «Eliminar parada» en el menú de la lista del día ya no borra de inmediato. Abre el diálogo compartido «¿Eliminar «…»?» con el aviso de que la acción no se puede deshacer y los botones Cancelar y Eliminar, igual que la ficha de la parada seleccionada.</li>
-      <li><strong>Menos errores posibles:</strong> la opción de eliminar deja de mostrarse en paradas fijas o ya visitadas, que el ViewModel rechaza; el borrado sigue siendo atómico y recalcula el resto del día.</li>
-      <li><strong>Validación en emulador API 36:</strong> actualización desde 9.50.0 conservando 7 viajes, 4 gastos y Room v17. En el día 4 (30 dic), «Opciones de Galería Uffizi» → «Eliminar parada» mostró «¿Eliminar «Galería Uffizi»?»; al pulsar Cancelar, la parada conservó su duración de 95 min (1 h 35 min), su nota «Reserva 1234 - entrada 10:00» y el bloque de Compras de las 18:00.</li>
-      <li><strong>Pruebas:</strong> 485 pruebas JVM (327 de <code>:core</code> y 158 de <code>:app</code>), 0 fallos; Lint sin errores. Nueva prueba en <code>MapDragOrderTest</code> que confirma que eliminar una parada fijada o completada se rechaza sin modificar la base.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> ritmo por día editable desde el itinerario, notas personales en paradas, duraciones personalizadas entre 5 y 720 minutos, añadir lugares guardados de Descubrir a un día concreto, bloques de compras y tiempo libre editables desde el itinerario, llegada y salida en viajes de un solo día, selección de lugares acotada por duración, separación de filtros activos y selección, horario real de restaurantes, fin de jornada unificado con el ritmo por fecha, grupos de marcadores validados en emulador, resumen de gastos del viaje, gastos en otras divisas con Room v17, or-opt, desglose diario por categoría, cambio de fecha de gastos, categorías, vistas previas de Hoy, rotaciones de tres días, radar «Cerca de ti», creación y borrado atómicos del borrador, ritmo por día con Room v14 y límite de presupuesto editable.</li>
+      <li><strong>Reordenación dentro del mismo día al reorganizar varios días:</strong> «Reorganizar varios días» de Hoy ahora puede proponer también reordenar las visitas pendientes y flexibles de una jornada con `LocalRouteOptimizer` (óptimo exacto en bloques de hasta 10 paradas y 2-opt/or-opt en bloques mayores), si con ello reduce estrictamente el traslado total.</li>
+      <li><strong>Mismas garantías:</strong> el reloj real del día debe seguir siendo viable (aperturas, comidas, reservas fijas, completadas, ventanas y límite de caminata); el reordenamiento compite por puntuación con las reubicaciones entre días y no cruza visitas si no conviene. La vista previa, la aplicación atómica y «Deshacer» no cambian.</li>
+      <li><strong>Validación:</strong> 486 pruebas JVM (328 de <code>:core</code> y 158 de <code>:app</code>), 0 fallos; Lint sin errores. Nueva prueba en <code>MultiDayReplannerTest</code> con dos visitas en orden invertido: propone invertirlas en el mismo día sin mover ninguna al día vacío. En emulador API 36 se instaló sobre 9.51.0 conservando 7 viajes, 4 gastos, Room v17, `dayPaces=2026-12-30=intense` y `dayLeisure=2026-12-30=shopping:60`; con los datos demo actuales «Reorganizar varios días» mantiene el aviso honesto de que no hay una reorganización segura.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> confirmación antes de eliminar una parada, ritmo por día editable desde el itinerario, notas personales en paradas, duraciones personalizadas entre 5 y 720 minutos, añadir lugares guardados de Descubrir a un día concreto, bloques de compras y tiempo libre editables desde el itinerario, llegada y salida en viajes de un solo día, selección de lugares acotada por duración, separación de filtros activos y selección, horario real de restaurantes, fin de jornada unificado con el ritmo por fecha, grupos de marcadores validados en emulador, resumen de gastos del viaje, gastos en otras divisas con Room v17, or-opt, desglose diario por categoría, cambio de fecha de gastos, categorías, vistas previas de Hoy, rotaciones de tres días, radar «Cerca de ti», creación y borrado atómicos del borrador, ritmo por día con Room v14 y límite de presupuesto editable.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -57,9 +56,9 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.51.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.51.0.apk</code>.</li>
-      <li>Se conserva la versión anterior 9.50.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.52.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.52.0.apk</code>.</li>
+      <li>Se conserva la versión anterior 9.51.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
     </ul>
   </div>
 
