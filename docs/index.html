@@ -34,23 +34,22 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.56.0</strong> (<code>versionCode</code> 65) · 31 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.56.0.apk">Descargar RouteViajero v9.56.0 (APK)</a></p>
+    <p><strong>Versión 9.57.0</strong> (<code>versionCode</code> 66) · 31 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.57.0.apk">Descargar RouteViajero v9.57.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>E65925812547D76639FEF5C822D5FB40728F88A3E2A1CC58AD5E5E85D3DE6138</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.56.0.apk.sha256">RouteViajero-v9.56.0.apk.sha256</a>.</p>
-    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.55.0.apk">RouteViajero v9.55.0</a> (<a href="downloads/RouteViajero-v9.55.0.apk.sha256">SHA-256</a>).</p>
+    <p><code>3225E616C44C1A5209039960F8156A220530C90404FA4DB1C7AFB171BEAAA9D9</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.57.0.apk.sha256">RouteViajero-v9.57.0.apk.sha256</a>.</p>
+    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.56.0.apk">RouteViajero v9.56.0</a> (<a href="downloads/RouteViajero-v9.56.0.apk.sha256">SHA-256</a>).</p>
   </div>
 
-  <h2>Novedades de la versión 9.56.0</h2>
+  <h2>Novedades de la versión 9.57.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Nuevas ciudades en el catálogo local:</strong> además de Florencia y Oporto, la app incluye <strong>Madrid</strong> (Museo del Prado, Reina Sofía, Palacio Real, Retiro, Plaza Mayor, Puerta del Sol, Mercado de San Miguel, Templo de Debod, Gran Vía, Thyssen y Jardín Botánico) y <strong>Washington D. C.</strong> (museos Smithsonian de Aire y Espacio, Historia Natural y Galería Nacional, Lincoln Memorial, Washington Monument, Capitolio, Casa Blanca, Jefferson Memorial, Biblioteca del Congreso, Georgetown Waterfront y memorial FDR), con 5 restaurantes locales por ciudad.</li>
-      <li><strong>Viajes de ejemplo ampliados:</strong> «Cargar viajes de ejemplo» crea ahora cuatro viajes: Florencia, Oporto, Madrid y Washington D. C., cada uno con su zona horaria y catálogo local.</li>
-      <li><strong>Búsqueda offline inmediata:</strong> al buscar una ciudad conocida por el catálogo local (Madrid, Washington D. C., Florencia u Oporto) los resultados aparecen sin esperar a la red; las ciudades desconocidas siguen consultando el proveedor en línea. Corrige la espera de hasta medio minuto detectada en el emulador sin DNS.</li>
-      <li><strong>Datos honestos:</strong> los lugares y restaurantes nuevos son reales y llevan el aviso de catálogo de demostración; precios y horarios sin confirmar quedan sin inventar y no se añadieron fotos sin licencia verificada (se muestra el marcador habitual).</li>
-      <li><strong>Validación:</strong> 503 pruebas JVM (335 de <code>:core</code> y 168 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias). Nuevas pruebas en <code>CatalogIntegrityTest</code>, <code>OtherCitiesScenarioTest</code> (planificación de Madrid y Washington con comidas y zona horaria propias), <code>SampleTripsTest</code> (4 viajes de ejemplo) y <code>HybridCatalogTest</code> (3: búsqueda local sin red y delegación en línea para ciudades desconocidas). En emulador API 36 se instaló sobre 9.55.0 conservando 7 viajes, 4 gastos y Room v17; el asistente mostró Madrid y Washington D. C. al buscar y permitió añadir ambos destinos como viaje multidestino.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> itinerario compartido con duraciones, precios y ciudad por día, archivar y restaurar viajes, renombrar viaje, reordenación de visitas del mismo día al reorganizar varios días, confirmación antes de eliminar una parada, ritmo por día editable, notas personales en paradas, duraciones personalizadas 5-720 min, añadir lugares guardados a un día concreto, bloques de compras y tiempo libre editables, llegada y salida en viajes de un solo día, selección de lugares acotada por duración, fin de jornada unificado, resumen de gastos, gastos en otras divisas con Room v17, or-opt, vistas previas de Hoy, rotaciones de tres días, radar «Cerca de ti», creación y borrado atómicos del borrador, ritmo por día con Room v14 y límite de presupuesto editable.</li>
+      <li><strong>Fotos en las tarjetas de Madrid y Washington D. C.:</strong> los 22 lugares nuevos tienen ya fotografía verificada de Wikimedia Commons; también 6 restaurantes nuevos (Sobrino de Botín, Mercado de San Miguel, Casa Lucio, Chocolatería San Ginés, Ben's Chili Bowl y Old Ebbitt Grill).</li>
+      <li><strong>Atribución completa y comprobada:</strong> cada fotografía incluye autor, licencia libre (CC BY, CC BY-SA o dominio público), enlace a la licencia y página de origen en Commons, obtenidos de la API de Wikimedia Commons con comprobación de licencia; las URLs usan <code>upload.wikimedia.org</code> con tamaño de 960 px.</li>
+      <li><strong>Sin inventar:</strong> los locales sin foto autorizada (El Rayo, Le Diplomate, Ted's Bulletin y los restaurantes anteriores que ya carecían de imagen) mantienen el marcador honesto en lugar de una foto ajena o sin licencia.</li>
+      <li><strong>Validación:</strong> 504 pruebas JVM (336 de <code>:core</code> y 168 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias). <code>CatalogIntegrityTest</code> comprueba que todos los lugares de Madrid y Washington tienen foto, que al menos 4 y 3 restaurantes respectivamente la tienen, y que autor, licencia libre, URL y fuente son válidos. En emulador API 36 se instaló sobre 9.56.0 conservando 7 viajes, 4 gastos y Room v17; el emulador no resuelve DNS para <code>upload.wikimedia.org</code>, por lo que la carga visual de las imágenes no se pudo comprobar allí (sí la ficha y las URLs desde el host con HTTP 200 en una muestra).</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> catálogo local de Florencia, Oporto, Madrid y Washington D. C.; viajes de ejemplo ampliados a cuatro; búsqueda de ciudades locales sin espera de red; itinerario compartido con duraciones, precios y ciudad por día; archivar y restaurar viajes; renombrar viaje; reordenación de visitas del mismo día al reorganizar varios días; confirmación antes de eliminar una parada; ritmo por día editable; notas personales; duraciones personalizadas 5-720 min; añadir lugares guardados a un día concreto; bloques de compras y tiempo libre editables; llegada y salida; selección de lugares acotada; fin de jornada unificado; resumen de gastos; gastos en otras divisas con Room v17; or-opt; vistas previas de Hoy; rotaciones de tres días; radar «Cerca de ti» y el resto de mejoras anteriores.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -58,9 +57,9 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.56.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.56.0.apk</code>.</li>
-      <li>Se conserva la versión anterior 9.55.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.57.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.57.0.apk</code>.</li>
+      <li>Se conserva la versión anterior 9.56.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
     </ul>
   </div>
 
