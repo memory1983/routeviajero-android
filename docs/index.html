@@ -34,21 +34,21 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.60.0</strong> (<code>versionCode</code> 69) · 31 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.60.0.apk">Descargar RouteViajero v9.60.0 (APK)</a></p>
+    <p><strong>Versión 9.61.0</strong> (<code>versionCode</code> 70) · 31 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.61.0.apk">Descargar RouteViajero v9.61.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>6ACAF5F79B1C107D7853E864F85CD85106A0CC2E3DBC500A1D06C33E13119596</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.60.0.apk.sha256">RouteViajero-v9.60.0.apk.sha256</a>.</p>
-    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.59.0.apk">RouteViajero v9.59.0</a> (<a href="downloads/RouteViajero-v9.59.0.apk.sha256">SHA-256</a>).</p>
+    <p><code>A289DB28FE39DDEB62B379B8B2353642B2270F22D572039E41870F378CCF6DC0</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.61.0.apk.sha256">RouteViajero-v9.61.0.apk.sha256</a>.</p>
+    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.60.0.apk">RouteViajero v9.60.0</a> (<a href="downloads/RouteViajero-v9.60.0.apk.sha256">SHA-256</a>).</p>
   </div>
 
-  <h2>Novedades de la versión 9.60.0</h2>
+  <h2>Novedades de la versión 9.61.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Fechas consecutivas sin solapes al añadir destinos:</strong> al añadir una segunda ciudad en el asistente, su estancia empieza ahora el día siguiente al fin de la anterior (calculado desde la fecha de salida más lejana), en lugar de partir de la fecha de inicio más lejana. Así destinos como Madrid (27–30 ene) y Washington D. C. (31 ene–3 feb) quedan consecutivos y el viaje se puede crear sin editar fechas ni ver el aviso de solape.</li>
-      <li><strong>Misma regla para destinos manuales:</strong> el alta manual de una ciudad usa también el fin de la estancia anterior como referencia.</li>
-      <li><strong>Validación:</strong> 507 pruebas JVM (336 de <code>:core</code> y 171 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias). Nueva prueba en <code>WizardStepsTest</code> (+1) comprueba que tras Madrid se añade Washington empezando el día siguiente al fin de Madrid, con duración de 4 días, sin errores de solape y pudiendo avanzar de paso. En emulador API 36 se instaló sobre 9.59.0 conservando 7 viajes, 4 gastos y Room v17; el asistente mostró Madrid (27–30 ene) y Washington D. C. (31 ene–3 feb) sin aviso de solape (`v9.60-asistente-dos-ciudades-sin-solape-emulador.png`).</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> añadir viajes de ejemplo que falten, fotos empaquetadas de Madrid y Washington, catálogo local de las cuatro ciudades, búsqueda de ciudades locales sin espera de red, fotos verificadas de Wikimedia Commons, itinerario compartido con duraciones, precios y ciudad por día, archivar y restaurar viajes, renombrar viaje, reordenación de visitas del mismo día al reorganizar varios días, confirmación antes de eliminar una parada, ritmo por día editable, notas personales, duraciones personalizadas 5-720 min, añadir lugares guardados a un día concreto, bloques de compras y tiempo libre editables, llegada y salida, selección acotada, fin de jornada unificado, resumen de gastos, gastos en otras divisas con Room v17, or-opt, vistas previas de Hoy, rotaciones de tres días, radar «Cerca de ti» y el resto de mejoras anteriores.</li>
+      <li><strong>Sin parpadeo de «Todavía no hay itinerario»:</strong> al abrir la pantalla de Itinerario se carga una vez el plan guardado antes de mostrar el contenido y después se sigue observando Room; si el viaje ya tiene plan, los días aparecen en el primer estado tras la carga en lugar de mostrar un instante la pantalla vacía.</li>
+      <li><strong>Misma lógica centralizada:</strong> se extrajo <code>applyDays</code> para aplicar días, marcadores, trazados, meriendas, día seleccionado y visibilidad desde la carga inicial y desde el Flow de Room, sin duplicar reglas.</li>
+      <li><strong>Validación:</strong> 508 pruebas JVM (336 de <code>:core</code> y 172 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias). Nueva prueba en <code>MapDragOrderTest</code> (+1) comprueba que al terminar la carga inicial el plan guardado ya está presente con sus visitas. En emulador API 36 se instaló sobre 9.60.0 conservando 7 viajes, 4 gastos y Room v17; al abrir «Florencia en primavera» no apareció la pantalla vacía y el plan de 5 días estuvo disponible.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> destinos consecutivos sin solape, añadir viajes de ejemplo que falten, fotos empaquetadas de Madrid y Washington, catálogo local de las cuatro ciudades, búsqueda de ciudades locales sin espera de red, fotos verificadas de Wikimedia Commons, itinerario compartido con duraciones, precios y ciudad por día, archivar y restaurar viajes, renombrar viaje, reordenación de visitas del mismo día al reorganizar varios días, confirmación antes de eliminar una parada, ritmo por día editable, notas personales, duraciones personalizadas 5-720 min, añadir lugares guardados a un día concreto, bloques de compras y tiempo libre editables, llegada y salida, selección acotada, fin de jornada unificado, resumen de gastos, gastos en otras divisas con Room v17, or-opt, vistas previas de Hoy, rotaciones de tres días, radar «Cerca de ti» y el resto de mejoras anteriores.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -56,9 +56,9 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.60.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.60.0.apk</code>.</li>
-      <li>Se conserva la versión anterior 9.59.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.61.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.61.0.apk</code>.</li>
+      <li>Se conserva la versión anterior 9.60.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
     </ul>
   </div>
 
