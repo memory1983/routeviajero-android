@@ -34,22 +34,22 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.57.0</strong> (<code>versionCode</code> 66) · 31 de diciembre de 2026 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.57.0.apk">Descargar RouteViajero v9.57.0 (APK)</a></p>
+    <p><strong>Versión 9.58.0</strong> (<code>versionCode</code> 67) · 31 de diciembre de 2026 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.58.0.apk">Descargar RouteViajero v9.58.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>3225E616C44C1A5209039960F8156A220530C90404FA4DB1C7AFB171BEAAA9D9</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.57.0.apk.sha256">RouteViajero-v9.57.0.apk.sha256</a>.</p>
-    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.56.0.apk">RouteViajero v9.56.0</a> (<a href="downloads/RouteViajero-v9.56.0.apk.sha256">SHA-256</a>).</p>
+    <p><code>D41D95C0A48CAC70471100E8030426991A47EB1F17EB0E1D950BA87E1DE09BC2</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.58.0.apk.sha256">RouteViajero-v9.58.0.apk.sha256</a>.</p>
+    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.57.0.apk">RouteViajero v9.57.0</a> (<a href="downloads/RouteViajero-v9.57.0.apk.sha256">SHA-256</a>).</p>
   </div>
 
-  <h2>Novedades de la versión 9.57.0</h2>
+  <h2>Novedades de la versión 9.58.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Fotos en las tarjetas de Madrid y Washington D. C.:</strong> los 22 lugares nuevos tienen ya fotografía verificada de Wikimedia Commons; también 6 restaurantes nuevos (Sobrino de Botín, Mercado de San Miguel, Casa Lucio, Chocolatería San Ginés, Ben's Chili Bowl y Old Ebbitt Grill).</li>
-      <li><strong>Atribución completa y comprobada:</strong> cada fotografía incluye autor, licencia libre (CC BY, CC BY-SA o dominio público), enlace a la licencia y página de origen en Commons, obtenidos de la API de Wikimedia Commons con comprobación de licencia; las URLs usan <code>upload.wikimedia.org</code> con tamaño de 960 px.</li>
-      <li><strong>Sin inventar:</strong> los locales sin foto autorizada (El Rayo, Le Diplomate, Ted's Bulletin y los restaurantes anteriores que ya carecían de imagen) mantienen el marcador honesto en lugar de una foto ajena o sin licencia.</li>
-      <li><strong>Validación:</strong> 504 pruebas JVM (336 de <code>:core</code> y 168 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias). <code>CatalogIntegrityTest</code> comprueba que todos los lugares de Madrid y Washington tienen foto, que al menos 4 y 3 restaurantes respectivamente la tienen, y que autor, licencia libre, URL y fuente son válidos. En emulador API 36 se instaló sobre 9.56.0 conservando 7 viajes, 4 gastos y Room v17; el emulador no resuelve DNS para <code>upload.wikimedia.org</code>, por lo que la carga visual de las imágenes no se pudo comprobar allí (sí la ficha y las URLs desde el host con HTTP 200 en una muestra).</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> catálogo local de Florencia, Oporto, Madrid y Washington D. C.; viajes de ejemplo ampliados a cuatro; búsqueda de ciudades locales sin espera de red; itinerario compartido con duraciones, precios y ciudad por día; archivar y restaurar viajes; renombrar viaje; reordenación de visitas del mismo día al reorganizar varios días; confirmación antes de eliminar una parada; ritmo por día editable; notas personales; duraciones personalizadas 5-720 min; añadir lugares guardados a un día concreto; bloques de compras y tiempo libre editables; llegada y salida; selección de lugares acotada; fin de jornada unificado; resumen de gastos; gastos en otras divisas con Room v17; or-opt; vistas previas de Hoy; rotaciones de tres días; radar «Cerca de ti» y el resto de mejoras anteriores.</li>
+      <li><strong>Fotos nuevas empaquetadas en el APK:</strong> los 28 JPEG de Madrid y Washington D. C. (22 lugares y 6 restaurantes) se incluyen en <code>assets/photos</code> y se mapean en <code>BundledPhotos</code>, igual que las fotos de Florencia y Oporto. Así las tarjetas muestran fotografía aunque el dispositivo no tenga red, no resuelva DNS o Wikimedia limite peticiones.</li>
+      <li><strong>Verificado en emulador sin DNS:</strong> se creó un viaje a Madrid desde el asistente y «Descubrir» mostró la tarjeta del Museo Nacional del Prado con su fotografía empaquetada (1 de 16 tarjetas, antes placeholder); captura <code>v9.58-descubrir-madrid-foto-emulador.png</code>. Se conservaron 7 viajes, 4 gastos y Room v17 tras actualizar desde 9.57.0.</li>
+      <li><strong>Cobertura de assets:</strong> nueva prueba Robolectric <code>BundledPhotosTest</code> exige que todas las fotos del catálogo de demostración (Florencia, Oporto, Madrid y Washington D. C.) tengan asset local en <code>assets/photos</code>.</li>
+      <li><strong>Validación:</strong> 505 pruebas JVM (336 de <code>:core</code> y 169 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias). Se mantienen las fotos con autor, licencia libre y fuente de Wikimedia Commons verificadas en 9.57.0.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> catálogo local de Florencia, Oporto, Madrid y Washington D. C.; viajes de ejemplo ampliados a cuatro; búsqueda local inmediata; fotos verificadas en los lugares nuevos; itinerario compartido con duraciones, precios y ciudad por día; archivar y restaurar viajes; renombrar viaje; reordenación de visitas del mismo día al reorganizar varios días; confirmación antes de eliminar una parada; ritmo por día editable; notas personales; duraciones personalizadas 5-720 min; añadir lugares guardados a un día concreto; bloques de compras y tiempo libre editables; llegada y salida; selección acotada; fin de jornada unificado; resumen de gastos; gastos en otras divisas con Room v17; or-opt; vistas previas de Hoy; rotaciones de tres días; radar «Cerca de ti» y el resto de mejoras anteriores.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -57,9 +57,9 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.57.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.57.0.apk</code>.</li>
-      <li>Se conserva la versión anterior 9.56.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.58.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.58.0.apk</code>.</li>
+      <li>Se conserva la versión anterior 9.57.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
     </ul>
   </div>
 
