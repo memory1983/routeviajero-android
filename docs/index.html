@@ -34,21 +34,21 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.75.0</strong> (<code>versionCode</code> 84) · 1 de enero de 2027 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.75.0.apk">Descargar RouteViajero v9.75.0 (APK)</a></p>
+    <p><strong>Versión 9.76.0</strong> (<code>versionCode</code> 85) · 2 de enero de 2027 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.76.0.apk">Descargar RouteViajero v9.76.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>4C2C647EE189B00BEB95F1D88B5E5D62CF97DC3100700E4730B6836A9CAB3FA8</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.75.0.apk.sha256">RouteViajero-v9.75.0.apk.sha256</a>.</p>
-    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.74.0.apk">RouteViajero v9.74.0</a> (<a href="downloads/RouteViajero-v9.74.0.apk.sha256">SHA-256</a>).</p>
+    <p><code>D93E9B3F7C161CA11AEF9DF60B85C3B9B431D272D6918A02434089F1F443F2A2</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.76.0.apk.sha256">RouteViajero-v9.76.0.apk.sha256</a>.</p>
+    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.75.0.apk">RouteViajero v9.75.0</a> (<a href="downloads/RouteViajero-v9.75.0.apk.sha256">SHA-256</a>).</p>
   </div>
 
-  <h2>Novedades de la versión 9.75.0</h2>
+  <h2>Novedades de la versión 9.76.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Más fotos en Venecia y otras ciudades externas:</strong> el resolvedor de fotos aprovecha ahora la etiqueta <code>wikipedia</code> que muchos lugares de OpenStreetMap ya traen (por ejemplo, «it:Gran Teatro La Fenice») para resolver varias fotos en una sola petición por idioma, aunque el artículo no tenga coordenadas o su nombre no coincida exactamente con el nombre de OSM. Además, si la búsqueda por geosearch no encuentra el artículo, prueba la búsqueda por nombre en Wikipedia exigiendo al menos dos términos y una coincidencia mínima del 60 %; solo usa imágenes con licencia libre de Wikimedia Commons.</li>
-      <li><strong>Sin fotos equivocadas:</strong> las licencias no comerciales o sin derivadas se siguen rechazando y, si no hay coincidencia segura, se mantiene el marcador «Sin fotografía autorizada». Las fotos resueltas se guardan en la caché local por ciudad para verse sin conexión.</li>
-      <li><strong>Validación:</strong> 524 pruebas JVM (346 de <code>:core</code> y 178 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias: 104 avisos y 5 sugerencias). Nuevas pruebas en <code>OsmPhotoResolverTest</code> (+2) para las etiquetas <code>wikipedia</code> de OSM en lote y la búsqueda por nombre cuando geosearch falla. En el equipo de desarrollo se comprobó la consulta real a Wikipedia para Venecia: la etiqueta de OSM de La Fenice apunta a «Gran Teatro La Fenice». En emulador API 36 se instaló sobre 9.74.0 conservando los viajes, 4 gastos y Room v17.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> fotos libres de Wikipedia/Wikimedia Commons para ciudades externas con caché, preparación sin conexión con todas las fotos empaquetadas, último viaje abierto recordado entre reinicios, París, Roma, Lisboa, Madrid y Washington en el catálogo local con fotos verificadas empaquetadas, estilo del mapa según la paleta de la app, búsqueda local de ciudades por nombre, país o clave interna, diálogos largos del itinerario desplazables, cabecera del día legible con fuentes grandes, aviso «Sin hueco suficiente» sin restaurantes ni identificadores internos, puntos suspensivos en títulos y textos largos, Hoy e Itinerario sin parpadeo inicial, destinos consecutivos sin solape, itinerario compartido, archivado y restaurado, renombrado, reordenación de visitas, ritmo por día, notas personales, duraciones personalizadas, bloques de compras y tiempo libre, resumen de gastos, divisas con Room v17, radar «Cerca de ti» y el resto de mejoras anteriores.</li>
+      <li><strong>Fotos en Venecia y ciudades externas con Wikidata:</strong> además de las etiquetas <code>wikipedia</code> de OSM, ahora se aprovecha la etiqueta <code>wikidata</code> de los lugares externos para consultar en lote la imagen principal (propiedad P18) y después obtener de Wikimedia Commons la miniatura de 960 px, autor, licencia y fuente. Solo se acepta si la licencia es libre; si no hay imagen o coincidencia segura se mantiene el marcador honesto.</li>
+      <li><strong>Más cobertura sin más espera:</strong> las imágenes de Wikidata y Wikipedia se resuelven en lotes de hasta 40 entidades por petición y quedan guardadas en la caché local por ciudad para verse sin conexión.</li>
+      <li><strong>Validación:</strong> 525 pruebas JVM (347 de <code>:core</code> y 178 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias: 104 avisos y 5 sugerencias). Nueva prueba en <code>OsmPhotoResolverTest</code> (+1) para la resolución de la propiedad P18 de Wikidata. En emulador API 36 se instaló sobre 9.75.0 conservando 12 filas de viaje (incluidos borradores), 4 gastos y Room v17.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> fotos libres de Wikipedia/Wikimedia Commons para ciudades externas con caché, etiquetas <code>wikipedia</code> de OSM en lote y búsqueda por nombre, preparación sin conexión con todas las fotos empaquetadas, último viaje abierto recordado entre reinicios, París, Roma, Lisboa, Madrid y Washington en el catálogo local con fotos verificadas empaquetadas, estilo del mapa según la paleta de la app, búsqueda local de ciudades por nombre, país o clave interna, diálogos largos del itinerario desplazables, cabecera del día legible con fuentes grandes, aviso «Sin hueco suficiente» sin restaurantes ni identificadores internos, puntos suspensivos en títulos y textos largos, Hoy e Itinerario sin parpadeo inicial, destinos consecutivos sin solape, itinerario compartido, archivado y restaurado, renombrado, reordenación de visitas, ritmo por día, notas personales, duraciones personalizadas, bloques de compras y tiempo libre, resumen de gastos, divisas con Room v17, radar «Cerca de ti» y el resto de mejoras anteriores.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -56,9 +56,9 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.75.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.75.0.apk</code>.</li>
-      <li>Se conserva la versión anterior 9.74.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.76.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.76.0.apk</code>.</li>
+      <li>Se conserva la versión anterior 9.75.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
     </ul>
   </div>
 
