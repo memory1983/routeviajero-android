@@ -34,22 +34,20 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.71.0</strong> (<code>versionCode</code> 80) · 1 de enero de 2027 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.71.0.apk">Descargar RouteViajero v9.71.0 (APK)</a></p>
+    <p><strong>Versión 9.72.0</strong> (<code>versionCode</code> 81) · 1 de enero de 2027 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.72.0.apk">Descargar RouteViajero v9.72.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>34AED99C5BF5A3AC58B44EA814E939CA907E4CC56ACBE77D104746F238E59806</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.71.0.apk.sha256">RouteViajero-v9.71.0.apk.sha256</a>.</p>
-    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.70.0.apk">RouteViajero v9.70.0</a> (<a href="downloads/RouteViajero-v9.70.0.apk.sha256">SHA-256</a>).</p>
+    <p><code>253269AAD9F8F350104C0146DC3694A28B5A82CFB99A1610AA321074702C51C3</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.72.0.apk.sha256">RouteViajero-v9.72.0.apk.sha256</a>.</p>
+    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.71.0.apk">RouteViajero v9.71.0</a> (<a href="downloads/RouteViajero-v9.71.0.apk.sha256">SHA-256</a>).</p>
   </div>
 
-  <h2>Novedades de la versión 9.71.0</h2>
+  <h2>Novedades de la versión 9.72.0</h2>
   <div class="card">
     <ul>
-      <li><strong>París en el catálogo local:</strong> 11 lugares reales (Torre Eiffel, Museo del Louvre, Catedral de Notre-Dame, Arco de Triunfo, Sacré-Cœur, Museo de Orsay, Jardín de Luxemburgo, Panteón, Ópera Garnier, Los Inválidos y Centro Pompidou) y 5 restaurantes (Bouillon Chartier, Café de Flore, Ladurée, Breizh Café y L'As du Fallafel). La búsqueda local encuentra «París», «paris» y «Francia» al instante sin esperar a la red.</li>
-      <li><strong>13 fotografías verificadas de Wikimedia Commons empaquetadas en el APK:</strong> autor, licencia libre y fuente comprobados para los 11 lugares y 2 restaurantes (Café de Flore y Ladurée); 121 assets en total. Los restaurantes sin imagen autorizada mantienen el marcador honesto.</li>
-      <li><strong>Nuevo viaje de ejemplo «París en cuatro paseos»:</strong> «Añadir viajes de ejemplo que falten» crea también el viaje de París en la zona horaria de París.</li>
-      <li><strong>Validación:</strong> 516 pruebas JVM (340 de <code>:core</code> y 176 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias: 104 avisos y 5 sugerencias). Nuevas comprobaciones de París en <code>OtherCitiesScenarioTest</code>, <code>CatalogIntegrityTest</code>, <code>BundledPhotosTest</code> y <code>SampleTripsTest</code>. En emulador API 36 se instaló sobre 9.70.0 conservando 11 viajes, 4 gastos y Room v17; se creó el ejemplo de París y «Descubrir» mostró 16 tarjetas con la Torre Eiffel y su fotografía empaquetada.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> el estilo del mapa sigue la paleta activa de la app, búsqueda local de ciudades por nombre, país o clave interna, Roma, Lisboa, Madrid y Washington en el catálogo local con fotos verificadas empaquetadas, diálogos largos del itinerario desplazables, cabecera del día legible con fuentes grandes, aviso «Sin hueco suficiente» sin restaurantes ni identificadores internos, puntos suspensivos en títulos y textos largos, preparación sin conexión con fotos empaquetadas contadas sin red, Hoy e Itinerario sin parpadeo inicial, destinos consecutivos sin solape, itinerario compartido, archivado y restaurado, renombrado, reordenación de visitas, ritmo por día, notas personales, duraciones personalizadas, bloques de compras y tiempo libre, resumen de gastos, divisas con Room v17, radar «Cerca de ti» y el resto de mejoras anteriores.</li>
+      <li><strong>Recuerda el último viaje abierto:</strong> al abrir un viaje y pasar a Descubrir o Itinerario, la app guarda ese viaje como referencia. Si se cierra y se vuelve a abrir la aplicación, las pestañas Descubrir e Itinerario recuperan el último viaje abierto (si sigue existiendo) en lugar de volver siempre al viaje en curso o al más próximo. Si el viaje guardado ya no existe, se mantiene la regla anterior: viaje en curso y, si no hay, el próximo por fecha de inicio.</li>
+      <li><strong>Validación:</strong> 517 pruebas JVM (340 de <code>:core</code> y 177 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias: 104 avisos y 5 sugerencias). Nueva prueba en <code>TripPhaseClassifierTest</code> (+1) para la elección del viaje de las pestañas. En emulador API 36 se instaló sobre 9.71.0 conservando 11 viajes, 4 gastos y Room v17.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> París, Roma, Lisboa, Madrid y Washington en el catálogo local con fotos verificadas empaquetadas, estilo del mapa según la paleta de la app, búsqueda local de ciudades por nombre, país o clave interna, diálogos largos del itinerario desplazables, cabecera del día legible con fuentes grandes, aviso «Sin hueco suficiente» sin restaurantes ni identificadores internos, puntos suspensivos en títulos y textos largos, preparación sin conexión con fotos empaquetadas contadas sin red, Hoy e Itinerario sin parpadeo inicial, destinos consecutivos sin solape, itinerario compartido, archivado y restaurado, renombrado, reordenación de visitas, ritmo por día, notas personales, duraciones personalizadas, bloques de compras y tiempo libre, resumen de gastos, divisas con Room v17, radar «Cerca de ti» y el resto de mejoras anteriores.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -57,9 +55,9 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.71.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.71.0.apk</code>.</li>
-      <li>Se conserva la versión anterior 9.70.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.72.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.72.0.apk</code>.</li>
+      <li>Se conserva la versión anterior 9.71.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
     </ul>
   </div>
 
