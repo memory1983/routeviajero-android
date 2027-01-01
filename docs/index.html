@@ -34,20 +34,22 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.72.0</strong> (<code>versionCode</code> 81) · 1 de enero de 2027 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.72.0.apk">Descargar RouteViajero v9.72.0 (APK)</a></p>
+    <p><strong>Versión 9.74.0</strong> (<code>versionCode</code> 83) · 1 de enero de 2027 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.74.0.apk">Descargar RouteViajero v9.74.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>253269AAD9F8F350104C0146DC3694A28B5A82CFB99A1610AA321074702C51C3</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.72.0.apk.sha256">RouteViajero-v9.72.0.apk.sha256</a>.</p>
-    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.71.0.apk">RouteViajero v9.71.0</a> (<a href="downloads/RouteViajero-v9.71.0.apk.sha256">SHA-256</a>).</p>
+    <p><code>22FAC21720181CF6CE701B3DCF6F130791F3ADBD8C293F02B12DDD492FA2BF8B</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.74.0.apk.sha256">RouteViajero-v9.74.0.apk.sha256</a>.</p>
+    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.72.0.apk">RouteViajero v9.72.0</a> (<a href="downloads/RouteViajero-v9.72.0.apk.sha256">SHA-256</a>).</p>
   </div>
 
-  <h2>Novedades de la versión 9.72.0</h2>
+  <h2>Novedades de la versión 9.74.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Recuerda el último viaje abierto:</strong> al abrir un viaje y pasar a Descubrir o Itinerario, la app guarda ese viaje como referencia. Si se cierra y se vuelve a abrir la aplicación, las pestañas Descubrir e Itinerario recuperan el último viaje abierto (si sigue existiendo) en lugar de volver siempre al viaje en curso o al más próximo. Si el viaje guardado ya no existe, se mantiene la regla anterior: viaje en curso y, si no hay, el próximo por fecha de inicio.</li>
-      <li><strong>Validación:</strong> 517 pruebas JVM (340 de <code>:core</code> y 177 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias: 104 avisos y 5 sugerencias). Nueva prueba en <code>TripPhaseClassifierTest</code> (+1) para la elección del viaje de las pestañas. En emulador API 36 se instaló sobre 9.71.0 conservando 11 viajes, 4 gastos y Room v17.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> París, Roma, Lisboa, Madrid y Washington en el catálogo local con fotos verificadas empaquetadas, estilo del mapa según la paleta de la app, búsqueda local de ciudades por nombre, país o clave interna, diálogos largos del itinerario desplazables, cabecera del día legible con fuentes grandes, aviso «Sin hueco suficiente» sin restaurantes ni identificadores internos, puntos suspensivos en títulos y textos largos, preparación sin conexión con fotos empaquetadas contadas sin red, Hoy e Itinerario sin parpadeo inicial, destinos consecutivos sin solape, itinerario compartido, archivado y restaurado, renombrado, reordenación de visitas, ritmo por día, notas personales, duraciones personalizadas, bloques de compras y tiempo libre, resumen de gastos, divisas con Room v17, radar «Cerca de ti» y el resto de mejoras anteriores.</li>
+      <li><strong>Fotos en ciudades externas como Venecia:</strong> cuando un destino no está en el catálogo local empaquetado (Venecia, Nápoles, Tokio, etc.), los lugares y restaurantes sin foto en OSM se enriquecen con imágenes libres de Wikipedia/Wikimedia Commons. Se busca el artículo más cercano por coordenadas, se exige que el título comparta términos con el nombre del lugar y se consulta la licencia en Commons; solo se asigna si es libre (CC0, CC BY, CC BY-SA o dominio público), con autor, licencia y fuente visibles en la tarjeta y la ficha. Si no hay coincidencia segura se mantiene el marcador honesto.</li>
+      <li><strong>Caché de fotos por ciudad:</strong> las fotos resueltas se guardan en el almacenamiento local junto al catálogo OSM, de modo que al volver a abrir la ciudad sin conexión se conservan. La búsqueda se hace por lotes con límite de tiempo para no bloquear la carga si la red va lenta.</li>
+      <li><strong>Preparación sin conexión completa:</strong> las fotos empaquetadas en el APK ya no consumen el límite de 24 descargas; el informe muestra todas las fotos disponibles sin declarar omitidas las que ya están en el dispositivo (por ejemplo, 28 de 28 en Florencia).</li>
+      <li><strong>Validación:</strong> 522 pruebas JVM (344 de <code>:core</code> y 178 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias: 104 avisos y 5 sugerencias). Nuevas pruebas en <code>OsmPhotoResolverTest</code> (4) y <code>OfflineTripPreparationTest</code> (+1), además de <code>TripPhaseClassifierTest</code> (+1) de la mejora del último viaje recordado. En emulador API 36 se instaló sobre 9.72.0 conservando 12 filas de viaje (incluidos borradores), 4 gastos y Room v17; «Preparar viaje sin conexión» en Florencia mostró «Fotos: 28 de 28 descargadas o ya en caché; 0 no disponibles», sin fotos omitidas. El emulador no resuelve DNS para Wikipedia/Overpass, por lo que la carga en vivo de Venecia no se pudo comprobar allí; la consulta real a Wikipedia para «Ponte di Rialto» en el equipo de desarrollo devolvió su artículo y foto.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> el último viaje abierto recordado entre reinicios, París, Roma, Lisboa, Madrid y Washington en el catálogo local con fotos verificadas empaquetadas, estilo del mapa según la paleta de la app, búsqueda local de ciudades por nombre, país o clave interna, diálogos largos del itinerario desplazables, cabecera del día legible con fuentes grandes, aviso «Sin hueco suficiente» sin restaurantes ni identificadores internos, puntos suspensivos en títulos y textos largos, Hoy e Itinerario sin parpadeo inicial, destinos consecutivos sin solape, itinerario compartido, archivado y restaurado, renombrado, reordenación de visitas, ritmo por día, notas personales, duraciones personalizadas, bloques de compras y tiempo libre, resumen de gastos, divisas con Room v17, radar «Cerca de ti» y el resto de mejoras anteriores.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -55,9 +57,9 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.72.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.72.0.apk</code>.</li>
-      <li>Se conserva la versión anterior 9.71.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.74.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.74.0.apk</code>.</li>
+      <li>Se conserva la versión anterior 9.72.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
     </ul>
   </div>
 
