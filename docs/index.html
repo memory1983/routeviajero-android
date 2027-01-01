@@ -34,21 +34,21 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.68.0</strong> (<code>versionCode</code> 77) · 1 de enero de 2027 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.68.0.apk">Descargar RouteViajero v9.68.0 (APK)</a></p>
+    <p><strong>Versión 9.69.0</strong> (<code>versionCode</code> 78) · 1 de enero de 2027 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.69.0.apk">Descargar RouteViajero v9.69.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>955F921B6DA82E58F97DA017BDBED9843998384923AF9AA29DBA97B1C9983712</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.68.0.apk.sha256">RouteViajero-v9.68.0.apk.sha256</a>.</p>
-    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.67.0.apk">RouteViajero v9.67.0</a> (<a href="downloads/RouteViajero-v9.67.0.apk.sha256">SHA-256</a>).</p>
+    <p><code>799F2233EBCAC619909855234A9B11DEC72AACA9EAE12DDAE8B277D3A4782788</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.69.0.apk.sha256">RouteViajero-v9.69.0.apk.sha256</a>.</p>
+    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.68.0.apk">RouteViajero v9.68.0</a> (<a href="downloads/RouteViajero-v9.68.0.apk.sha256">SHA-256</a>).</p>
   </div>
 
-  <h2>Novedades de la versión 9.68.0</h2>
+  <h2>Novedades de la versión 9.69.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Diálogos largos desplazables:</strong> el detalle de foto, los diálogos de «Mover a otro día» (desde la lista y desde la ficha de la parada) y «Fijar a una hora» ahora permiten desplazamiento vertical, de modo que en viajes con muchos días o con fuentes grandes el contenido no queda cortado ni oculta las acciones.</li>
-      <li><strong>Títulos con puntos suspensivos:</strong> el título del detalle de foto usa puntos suspensivos si no cabe en dos líneas, en lugar de recortarse.</li>
-      <li><strong>Validación:</strong> 513 pruebas JVM (338 de <code>:core</code> y 175 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias: 104 avisos y 5 sugerencias). En emulador API 36 se instaló sobre 9.67.0 conservando 11 viajes, 4 gastos y Room v17; con la fuente al 130 % se abrió el detalle de foto desde el mapa y se vio completo, con autor, licencia, fuente y «Cerrar».</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> Roma, Lisboa, Madrid y Washington en el catálogo local con fotos verificadas empaquetadas, cabecera del día legible con fuentes grandes, aviso «Sin hueco suficiente» sin restaurantes ni identificadores internos, puntos suspensivos en títulos y textos largos, preparación sin conexión con fotos empaquetadas contadas sin red, Hoy e Itinerario sin parpadeo inicial, destinos consecutivos sin solape, búsqueda local inmediata, itinerario compartido, archivado y restaurado, renombrado, reordenación de visitas, ritmo por día, notas personales, duraciones personalizadas, bloques de compras y tiempo libre, resumen de gastos, divisas con Room v17, radar «Cerca de ti» y el resto de mejoras anteriores.</li>
+      <li><strong>Búsqueda local de ciudades más completa:</strong> el catálogo reconoce ahora la clave interna de cada ciudad y el país sin tildes, de modo que «rome» encuentra Roma y «lisbon» encuentra Lisboa, «espana» encuentra Madrid y «portugal» devuelve Oporto y Lisboa al instante sin esperar a la red. También sigue funcionando la búsqueda por nombre con o sin tildes y mayúsculas.</li>
+      <li><strong>Modo oscuro revisado:</strong> en emulador API 36 con modo noche activado se revisaron «Tus viajes», el asistente de búsqueda de ciudad y la búsqueda «rome» en modo oscuro, con contraste legible y sin cambios en los datos.</li>
+      <li><strong>Validación:</strong> 514 pruebas JVM (339 de <code>:core</code> y 175 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias: 104 avisos y 5 sugerencias). Nueva prueba en <code>CatalogIntegrityTest</code> (+1) para Lisboa y Roma por nombre, país o clave interna. En emulador API 36 se instaló sobre 9.68.0 conservando 11 viajes, 4 gastos y Room v17; el asistente encontró «Roma · Italia · Europe/Rome» al buscar «rome» en modo oscuro.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> Roma, Lisboa, Madrid y Washington en el catálogo local con fotos verificadas empaquetadas, diálogos largos del itinerario desplazables, cabecera del día legible con fuentes grandes, aviso «Sin hueco suficiente» sin restaurantes ni identificadores internos, puntos suspensivos en títulos y textos largos, preparación sin conexión con fotos empaquetadas contadas sin red, Hoy e Itinerario sin parpadeo inicial, destinos consecutivos sin solape, itinerario compartido, archivado y restaurado, renombrado, reordenación de visitas, ritmo por día, notas personales, duraciones personalizadas, bloques de compras y tiempo libre, resumen de gastos, divisas con Room v17, radar «Cerca de ti» y el resto de mejoras anteriores.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -56,9 +56,9 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.68.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.68.0.apk</code>.</li>
-      <li>Se conserva la versión anterior 9.67.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.69.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.69.0.apk</code>.</li>
+      <li>Se conserva la versión anterior 9.68.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
     </ul>
   </div>
 
