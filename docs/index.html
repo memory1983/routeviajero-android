@@ -34,21 +34,22 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.65.0</strong> (<code>versionCode</code> 74) · 1 de enero de 2027 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.65.0.apk">Descargar RouteViajero v9.65.0 (APK)</a></p>
+    <p><strong>Versión 9.66.0</strong> (<code>versionCode</code> 75) · 1 de enero de 2027 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.66.0.apk">Descargar RouteViajero v9.66.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>BD23E929DCD5531A780CF8623DB0B081C5640A26B99B85DF98B4295A7997B018</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.65.0.apk.sha256">RouteViajero-v9.65.0.apk.sha256</a>.</p>
-    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.64.0.apk">RouteViajero v9.64.0</a> (<a href="downloads/RouteViajero-v9.64.0.apk.sha256">SHA-256</a>).</p>
+    <p><code>C4B6A1A0BF58AB0B8A117D0E63C451D4FA5D207F6EBA2123923DB8A5E7B4192F</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.66.0.apk.sha256">RouteViajero-v9.66.0.apk.sha256</a>.</p>
+    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.65.0.apk">RouteViajero v9.65.0</a> (<a href="downloads/RouteViajero-v9.65.0.apk.sha256">SHA-256</a>).</p>
   </div>
 
-  <h2>Novedades de la versión 9.65.0</h2>
+  <h2>Novedades de la versión 9.66.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Cabecera del día legible con fuentes grandes:</strong> en el itinerario, el presupuesto diario pasa a mostrarse a todo el ancho bajo la cabecera y el modo de edición del orden usa un icono compacto con descripción accesible («Editar orden» / «Listo»). Con el tamaño de fuente del sistema al 130 %, el título del día, el resumen de paradas y el aviso de presupuesto ya no se estrechan en una columna mínima.</li>
-      <li><strong>Sin cambios de comportamiento:</strong> «Editar orden» sigue activando el arrastre de paradas y el presupuesto, los gastos y el menú del día conservan su funcionamiento.</li>
-      <li><strong>Validación:</strong> 511 pruebas JVM (336 de <code>:core</code> y 175 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias: 104 avisos y 5 sugerencias). En emulador API 36 se instaló sobre 9.64.0 conservando 7 viajes, 4 gastos y Room v17, y se revisó el itinerario con el tamaño de fuente al 130 % y de nuevo al 100 %.</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> aviso «Sin hueco suficiente» sin restaurantes ni identificadores internos, puntos suspensivos en títulos y textos largos, preparación sin conexión con fotos empaquetadas contadas sin red, pantalla Hoy sin parpadeo, itinerario sin parpadeo inicial, destinos consecutivos sin solape, añadir viajes de ejemplo que falten, fotos empaquetadas de Madrid y Washington, catálogo local de cuatro ciudades, búsqueda de ciudades locales sin espera de red, fotos verificadas de Wikimedia Commons, itinerario compartido con duraciones, precios y ciudad por día, archivar y restaurar viajes, renombrar viaje, reordenación de visitas del mismo día al reorganizar varios días, confirmación antes de eliminar una parada, ritmo por día editable, notas personales, duraciones personalizadas 5-720 min, añadir lugares guardados a un día concreto, bloques de compras y tiempo libre editables, llegada y salida, selección acotada, fin de jornada unificado, resumen de gastos, gastos en otras divisas con Room v17, or-opt, vistas previas de Hoy, rotaciones de tres días, radar «Cerca de ti» y el resto de mejoras anteriores.</li>
+      <li><strong>Lisboa en el catálogo local:</strong> 11 lugares reales (Torre de Belém, Mosteiro dos Jerónimos, Padrão dos Descobrimentos, Praça do Comércio, Castelo de São Jorge, Sé Catedral, Elevador de Santa Justa, Convento do Carmo, Miradouro da Senhora do Monte, Museu Nacional do Azulejo y MAAT) y 5 restaurantes (Pastéis de Belém, Time Out Market Lisboa, Café A Brasileira, Cervejaria Ramiro y Taberna da Rua das Flores). La búsqueda de ciudades reconoce «Lisboa» y «lisbon» al instante sin esperar a la red.</li>
+      <li><strong>14 fotografías verificadas de Wikimedia Commons empaquetadas en el APK:</strong> autor, licencia libre y fuente comprobados; las fotos locales de Lisboa se ven sin conexión. Los restaurantes sin imagen autorizada mantienen el marcador honesto.</li>
+      <li><strong>Nuevo viaje de ejemplo «Lisboa junto al Tajo»:</strong> «Añadir viajes de ejemplo que falten» crea también el viaje de Lisboa en la zona horaria de Lisboa.</li>
+      <li><strong>Validación:</strong> 512 pruebas JVM (337 de <code>:core</code> y 175 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias: 104 avisos y 5 sugerencias). Nuevas comprobaciones de Lisboa en <code>OtherCitiesScenarioTest</code>, <code>CatalogIntegrityTest</code>, <code>BundledPhotosTest</code> y <code>SampleTripsTest</code>. En emulador API 36 se instaló sobre 9.65.0 conservando 7 viajes, 4 gastos y Room v17; se creó el ejemplo de Lisboa y «Descubrir» mostró la Torre de Belém con su fotografía empaquetada.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> cabecera del día legible con fuentes grandes, aviso «Sin hueco suficiente» sin restaurantes ni identificadores internos, puntos suspensivos en títulos y textos largos, preparación sin conexión con fotos empaquetadas contadas sin red, Hoy e Itinerario sin parpadeo inicial, destinos consecutivos sin solape, Madrid y Washington en el catálogo local, búsqueda local inmediata, fotos verificadas, itinerario compartido, archivado y restaurado, renombrado, reordenación de visitas, ritmo por día, notas personales, duraciones personalizadas, bloques de compras y tiempo libre, resumen de gastos, divisas con Room v17, radar «Cerca de ti» y el resto de mejoras anteriores.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -56,9 +57,9 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.65.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.65.0.apk</code>.</li>
-      <li>Se conserva la versión anterior 9.64.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.66.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.66.0.apk</code>.</li>
+      <li>Se conserva la versión anterior 9.65.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
     </ul>
   </div>
 
