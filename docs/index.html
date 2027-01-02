@@ -34,21 +34,21 @@
 
   <div class="card">
     <h2>Última versión</h2>
-    <p><strong>Versión 9.79.0</strong> (<code>versionCode</code> 88) · 2 de enero de 2027 · Android 8.0 o posterior</p>
-    <p><a class="button" href="downloads/RouteViajero-v9.79.0.apk">Descargar RouteViajero v9.79.0 (APK)</a></p>
+    <p><strong>Versión 9.80.0</strong> (<code>versionCode</code> 89) · 2 de enero de 2027 · Android 8.0 o posterior</p>
+    <p><a class="button" href="downloads/RouteViajero-v9.80.0.apk">Descargar RouteViajero v9.80.0 (APK)</a></p>
     <p class="muted">SHA-256:</p>
-    <p><code>57192BF8C40E8CF2E5DAD45DE53D8724D153223D86DA11BD6F11A8E9B8855B03</code></p>
-    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.79.0.apk.sha256">RouteViajero-v9.79.0.apk.sha256</a>.</p>
-    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.78.0.apk">RouteViajero v9.78.0</a> (<a href="downloads/RouteViajero-v9.78.0.apk.sha256">SHA-256</a>).</p>
+    <p><code>07CB7D0A4706908BE2402682F2A5251AE42A93ABF62E2AC4ED9E5FBBF18DAD3B</code></p>
+    <p class="muted">También disponible en <a href="downloads/RouteViajero-v9.80.0.apk.sha256">RouteViajero-v9.80.0.apk.sha256</a>.</p>
+    <p class="muted">Recuperación: <a href="downloads/RouteViajero-v9.79.0.apk">RouteViajero v9.79.0</a> (<a href="downloads/RouteViajero-v9.79.0.apk.sha256">SHA-256</a>).</p>
   </div>
 
-  <h2>Novedades de la versión 9.79.0</h2>
+  <h2>Novedades de la versión 9.80.0</h2>
   <div class="card">
     <ul>
-      <li><strong>Optimización exacta de jornadas más largas:</strong> el optimizador diario resuelve con programación dinámica de Held-Karp bloques de hasta 12 paradas movibles (antes 10), respetando anclas fijas o completadas. Los bloques mayores siguen usando vecino más cercano + 2-opt + or-opt.</li>
-      <li><strong>Menos cálculos repetidos:</strong> la matriz de distancias del bloque se precalcula una vez y se reutiliza en todas las transiciones de la programación dinámica.</li>
-      <li><strong>Validación:</strong> 528 pruebas JVM (350 de <code>:core</code> y 178 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias: 104 avisos y 5 sugerencias). Nueva prueba de bloque exacto de 12 paradas en <code>LocalRouteOptimizerTest</code>. En emulador API 36 se instaló sobre 9.78.0 conservando 13 filas de viaje (incluidos borradores), 4 gastos y Room v17, y la app abrió en «Tus viajes».</li>
-      <li><strong>Incluye las mejoras anteriores:</strong> Ámsterdam, Venecia, París, Roma, Lisboa, Madrid y Washington en el catálogo local con fotos verificadas empaquetadas, fotos libres de Wikipedia/Wikimedia Commons para otras ciudades externas con caché, etiquetas <code>wikipedia</code> y <code>wikidata</code> de OSM en lote y búsqueda por nombre, preparación sin conexión con todas las fotos empaquetadas, último viaje abierto recordado entre reinicios, estilo del mapa según la paleta de la app, búsqueda local de ciudades por nombre, país o clave interna, diálogos largos del itinerario desplazables, cabecera del día legible con fuentes grandes, aviso «Sin hueco suficiente» sin restaurantes ni identificadores internos, puntos suspensivos en títulos y textos largos, Hoy e Itinerario sin parpadeo inicial, destinos consecutivos sin solape, itinerario compartido, archivado y restaurado, renombrado, reordenación de visitas, ritmo por día, notas personales, duraciones personalizadas, bloques de compras y tiempo libre, resumen de gastos, divisas con Room v17, radar «Cerca de ti» y el resto de mejoras anteriores.</li>
+      <li><strong>Más restaurantes con fotografía propia:</strong> se añaden fotos libres verificadas de Wikimedia Commons empaquetadas en el APK para Bouillon Chartier y L'As du Fallafel (París) y Caffè Florian (Venecia), con autor, licencia, URL de licencia y fuente reales.</li>
+      <li><strong>Visibles también sin conexión:</strong> las tarjetas de restaurante de esos locales muestran ya su fotografía sin depender de la red; se mantiene el marcador honesto en los locales sin imagen autorizada.</li>
+      <li><strong>Validación:</strong> 528 pruebas JVM (350 de <code>:core</code> y 178 de <code>:app</code>), 0 fallos; Lint sin errores (109 incidencias: 104 avisos y 5 sugerencias). <code>CatalogIntegrityTest</code> exige ya al menos 4 restaurantes con foto en París y 2 en Venecia, y valida las fotos de restaurantes de Venecia; <code>BundledPhotosTest</code> cubre las 148 fotos empaquetadas. En emulador API 36 se instaló sobre 9.79.0 conservando 13 filas de viaje (incluidos borradores), 4 gastos y Room v17.</li>
+      <li><strong>Incluye las mejoras anteriores:</strong> optimización exacta de bloques diarios de hasta 12 paradas con costes precalculados, Ámsterdam, Venecia, París, Roma, Lisboa, Madrid y Washington en el catálogo local con fotos verificadas empaquetadas, fotos libres de Wikipedia/Wikimedia Commons para otras ciudades externas con caché, etiquetas <code>wikipedia</code> y <code>wikidata</code> de OSM en lote y búsqueda por nombre, preparación sin conexión con todas las fotos empaquetadas, último viaje abierto recordado entre reinicios, estilo del mapa según la paleta de la app, búsqueda local de ciudades por nombre, país o clave interna, diálogos largos del itinerario desplazables, cabecera del día legible con fuentes grandes, aviso «Sin hueco suficiente» sin restaurantes ni identificadores internos, puntos suspensivos en títulos y textos largos, Hoy e Itinerario sin parpadeo inicial, destinos consecutivos sin solape, itinerario compartido, archivado y restaurado, renombrado, reordenación de visitas, ritmo por día, notas personales, duraciones personalizadas, bloques de compras y tiempo libre, resumen de gastos, divisas con Room v17, radar «Cerca de ti» y el resto de mejoras anteriores.</li>
     </ul></div>
 
   <h2>Instalación e integridad</h2>
@@ -56,9 +56,9 @@
     <ul>
       <li>Se instala o actualiza con <code>applicationId</code> <code>com.routeviajero.app</code> y la misma firma de depuración que las versiones anteriores; conserva los viajes y datos guardados.</li>
       <li>Es una compilación release de pruebas firmada con la clave de depuración del proyecto. No es una publicación de Google Play ni una firma de producción.</li>
-      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.79.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
-      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.79.0.apk</code>.</li>
-      <li>Se conserva la versión anterior 9.78.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
+      <li>Para verificar la descarga en Windows: <code>Get-FileHash .\RouteViajero-v9.80.0.apk -Algorithm SHA256</code>. El resultado debe coincidir con el hash indicado arriba.</li>
+      <li>En macOS o Linux: <code>sha256sum RouteViajero-v9.80.0.apk</code>.</li>
+      <li>Se conserva la versión anterior 9.79.0 como descarga de recuperación; la instalación de la última versión la sustituye conservando los viajes.</li>
     </ul>
   </div>
 
